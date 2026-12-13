@@ -1,7 +1,8 @@
 import { describe, expect, it } from "vitest";
-import raw from "@/data/hostels/bh1.json";
+import raw from "@/data/menus/boys-hostel-menu.json";
+import { getMenuForHostel, hostels, menus } from "@/data/hostels";
 import { WEEK1_ANCHOR_SUNDAY } from "@/config/menuConfig";
-import { buildMealView, cycleInfo, formatTiming, liveState, resolveEntries, timingsFor } from "./menuEngine";
+import { buildMealView, cycleInfo, formatTiming, liveMealPreview, liveState, resolveEntries, timingsFor } from "./menuEngine";
 import { zonedNow } from "./date";
 import type { HostelMenuData } from "./types";
 
@@ -11,9 +12,33 @@ const texts = (date: string, meal: Parameters<typeof resolveEntries>[2]) => reso
 const row = (date: string, meal: Parameters<typeof resolveEntries>[2], slot: string, section?: string) =>
   resolveEntries(data, date, meal, ANCHOR).find((r) => r.slot === slot && (!section || r.section === section));
 
-describe("config", () => {
+describe("config & shared hostel registry", () => {
   it("anchor is a Sunday", () => {
     expect(cycleInfo(WEEK1_ANCHOR_SUNDAY, WEEK1_ANCHOR_SUNDAY).day).toBe("sunday");
+  });
+
+  it("all 10 hostels share the exact same boys-hostel-menu object and PDF", () => {
+    expect(hostels).toHaveLength(10);
+    const first = getMenuForHostel(hostels[0]);
+    expect(first).toBeTruthy();
+    for (const h of hostels) {
+      expect(h.officialPdf).toBe("/menus/boys-hostel-official-menu.pdf");
+      expect(getMenuForHostel(h)).toBe(first);
+    }
+  });
+
+  it("changing one hostel's menuId to a missing ID returns null only for that hostel", () => {
+    const modified = hostels.map((h) => (h.id === "bh5" ? { ...h, menuId: "missing-menu" } : h));
+    expect(getMenuForHostel("bh5", menus, modified)).toBeNull();
+    expect(getMenuForHostel("bh1", menus, modified)).not.toBeNull();
+    expect(getMenuForHostel("bh10", menus, modified)).not.toBeNull();
+  });
+
+  it("computes live meal preview line for dashboard cards", () => {
+    const preview = liveMealPreview(data, zonedNow(new Date("2026-12-13T07:30:00Z")), ANCHOR, []);
+    expect(preview?.isServing).toBe(true);
+    expect(preview?.mealLabel).toBe("Lunch");
+    expect(preview?.fullText).toContain("Serving now · Lunch:");
   });
 });
 

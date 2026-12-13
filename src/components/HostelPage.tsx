@@ -1,33 +1,40 @@
 "use client";
 
-import { motion } from "framer-motion";
-import { ArrowLeft } from "lucide-react";
+import { AnimatePresence, motion } from "framer-motion";
+import { ArrowLeft, Download, FileText, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import DateStrip from "./DateStrip";
 import MealTabs, { type Badge } from "./MealTabs";
 import MenuList from "./MenuList";
 import EmptyState from "./EmptyState";
 import ErrorBoundary from "./ErrorBoundary";
+import NotesFooter from "./NotesFooter";
+import MessServices from "./MessServices";
 import Footer from "./Footer";
 import type { HostelConfig } from "@/config/hostels";
-import { fmt, relativeLabel, zonedClock } from "@/lib/date";
+import { HOLIDAYS, WEEK1_ANCHOR_SUNDAY } from "@/config/menuConfig";
+import { fmt, relativeLabel, zonedNow } from "@/lib/date";
 import { MEALS } from "@/lib/meals";
+import { withBasePath } from "@/lib/paths";
 import {
-  DEFAULT_MEAL_TIMINGS,
-  MEAL_PAGE_TIMINGS,
-  computeLiveMealStatus,
-  getHostelMealItems,
-  hasHostelDateMenu,
-  type MenuJson,
-} from "@/lib/messMenu";
-import type { MenuLoadState } from "@/lib/useMenuData";
+  buildMealView,
+  cycleInfo,
+  cycleLabel,
+  formatTiming,
+  liveState,
+  timingsFor,
+  type LiveState,
+  type MealView,
+} from "@/lib/menuEngine";
+import type { HostelDataState } from "@/lib/useHostelData";
 import type { MealKey } from "@/lib/types";
 import { useNow } from "@/lib/useNow";
 
 type Props = {
   hostel: HostelConfig;
   index: number;
-  menuState: MenuLoadState;
+  state: HostelDataState;
+  /** null = automatic (today, or tomorrow after dinner); string = chosen date. */
   date: string | null;
   onDateChange: (key: string) => void;
   onBack: () => void;
@@ -35,52 +42,83 @@ type Props = {
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
-export default function HostelPage({ hostel, index, menuState, date, onDateChange, onBack }: Props) {
+export default function HostelPage({ hostel, index, state, date, onDateChange, onBack }: Props) {
   const now = useNow(1000);
-  const clock = useMemo(() => zonedClock(now ?? new Date()), [now]);
-  const today = clock.key;
-  const menuData: MenuJson | null = menuState.status === "ready" ? menuState.data : null;
-  const mealTimings = menuData?.mealTimings ?? DEFAULT_MEAL_TIMINGS;
+  const zoned = useMemo(() => zonedNow(now ?? new Date()), [now]);
+  const today = zoned.key;
+  const data = state.status === "ready" ? state.data : null;
 
-  // Default selected date is TODAY unless student explicitly picked another date.
-  const effectiveDate = date ?? today;
+  const live: LiveState | null = useMemo(() => {
+    if (!data) return null;
+    try {
+      return liveState(data, zoned, HOLIDAYS);
+    } catch {
+      return null;
+    }
+  }, [data, zoned]);
 
-  const live = useMemo(
-    () => computeLiveMealStatus(clock.totalSeconds, mealTimings),
-    [clock.totalSeconds, mealTimings]
-  );
+  const effectiveDate = date ?? live?.date ?? today;
 
-  const [meal, setMeal] = useState<MealKey>(() => live.currentMeal?.meal ?? live.nextMeal.meal);
+  const [meal, setMeal] = useState<MealKey>("breakfast");
   const [direction, setDirection] = useState(1);
+  const [pdfOpen, setPdfOpen] = useState(false);
   const initialised = useRef(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const num = String(index + 1).padStart(2, "0");
 
+  // Auto-select the meal being served now (or next meal) when opening today/live date.
   useEffect(() => {
-    if (initialised.current) return;
+    if (initialised.current || !live) return;
     initialised.current = true;
-    if (effectiveDate === today) {
-      setMeal(live.currentMeal?.meal ?? live.nextMeal.meal);
-    } else {
-      setMeal("breakfast");
+    if (date === null || date === live.date) {
+      setMeal(live.meal);
     }
-  }, [effectiveDate, today, live]);
+  }, [live, date]);
 
   useEffect(() => {
     rootRef.current?.focus({ preventScroll: true });
     const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") onBack();
+      if (e.key === "Escape") {
+        if (pdfOpen) setPdfOpen(false);
+        else onBack();
+      }
     };
     window.addEventListener("keydown", onKey);
     return () => window.removeEventListener("keydown", onKey);
-  }, [onBack]);
+  }, [onBack, pdfOpen]);
+
+  const cycle = cycleInfo(effectiveDate, WEEK1_ANCHOR_SUNDAY);
+  const timing = data ? timingsFor(data, effectiveDate, HOLIDAYS) : null;
+  const timingText = Object.fromEntries(
+    MEALS.map((m) => [m.key, timing ? formatTiming(timing.timings[m.key]) : ""])
+  ) as Record<MealKey, string>;
+
+  const shortTimingText = Object.fromEntries(
+    MEALS.map((m) => [
+      m.key,
+      timing
+        ? `${timing.timings[m.key].start.replace(/\s*(AM|PM)$/i, "")}–${timing.timings[m.key].end}`
+        : "",
+    ])
+  ) as Record<MealKey, string>;
 
   const badges: Partial<Record<MealKey, Badge>> = {};
-  if (effectiveDate === today) {
-    if (live.currentMeal) {
-      badges[live.currentMeal.meal] = { kind: "serving", text: "Serving Now" };
-    } else if (!live.isTomorrow) {
-      badges[live.nextMeal.meal] = { kind: "next", text: `Up Next · ${live.nextMeal.startLabel}` };
+  if (live && live.date === effectiveDate) {
+    badges[live.meal] =
+      live.status === "serving"
+        ? { kind: "serving", text: "Serving now" }
+        : {
+            kind: "next",
+            text: `${live.date === today ? "Up next" : "Tomorrow"} · starts ${live.startsAt.replace(/^0/, "")}`,
+          };
+  }
+
+  let view: MealView | null = null;
+  if (data) {
+    try {
+      view = buildMealView(data, effectiveDate, meal, WEEK1_ANCHOR_SUNDAY);
+    } catch (e) {
+      console.error("[thalipu] could not build view", e);
     }
   }
 
@@ -97,8 +135,8 @@ export default function HostelPage({ hostel, index, menuState, date, onDateChang
   };
 
   const rel = relativeLabel(effectiveDate, today);
-  const hasDateMenu = hasHostelDateMenu(menuData, hostel.id, effectiveDate);
-  const items = getHostelMealItems(menuData, hostel.id, effectiveDate, meal);
+  const services = data?.messServices2026_27;
+  const pdfHref = hostel.officialPdf ? withBasePath(hostel.officialPdf) : null;
 
   return (
     <div ref={rootRef} tabIndex={-1} className="min-h-dvh outline-none">
@@ -141,13 +179,12 @@ export default function HostelPage({ hostel, index, menuState, date, onDateChang
             aria-hidden
             layout="position"
             layoutId={`hostel-num-${hostel.id}`}
-            className="font-serif text-[clamp(3.25rem,14vw,7.5rem)] font-light leading-[0.8] tracking-tight text-terracotta"
-            style={{ fontVariationSettings: '"opsz" 144, "SOFT" 50' }}
+            className="font-serif text-[clamp(3.25rem,14vw,7.5rem)] font-normal leading-[0.8] tracking-tight text-terracotta"
           >
             {num}
           </motion.span>
           <div className="min-w-0 pb-0.5 sm:pb-1">
-            <span className="label">No. {num} &middot; Hostel Mess</span>
+            <span className="label">No. {num} &middot; Mess</span>
             <motion.h1
               layout="position"
               layoutId={`hostel-name-${hostel.id}`}
@@ -155,25 +192,37 @@ export default function HostelPage({ hostel, index, menuState, date, onDateChang
             >
               {hostel.name}
             </motion.h1>
-            <p className="mt-1.5 font-serif text-[clamp(0.95rem,3vw,1.125rem)] italic text-ink-soft sm:mt-2">
-              {rel ? `${rel}, ` : ""}
-              {fmt.long(effectiveDate)}
-            </p>
+            {data && (
+              <>
+                <p className="mt-1.5 font-serif text-[clamp(0.95rem,3vw,1.125rem)] text-ink-soft sm:mt-2">
+                  {rel ? `${rel}, ` : ""}
+                  {fmt.long(effectiveDate)}
+                </p>
+                <p className="label mt-2 flex flex-wrap gap-x-3 gap-y-1">
+                  <span className="!text-ink">{cycleLabel(cycle)}</span>
+                  {timing?.set === "sundaysHolidays" && <span>Sunday / holiday timings</span>}
+                </p>
+              </>
+            )}
           </div>
         </header>
 
-        {menuState.status === "loading" && (
-          <p className="py-20 text-center font-serif text-xl italic text-ink-faint" role="status">
-            Setting the table&hellip;
-          </p>
+        {state.status === "none" && (
+          <div className="card-paper mx-auto w-full max-w-4xl rounded-[6px] border border-divider">
+            <EmptyState
+              eyebrow="Coming soon"
+              title="Menu for this hostel will be published soon."
+              message="Only menus published by the mess appear here. Please check back later."
+            />
+          </div>
         )}
 
-        {menuState.status === "error" && (
-          <div className="card-paper rounded-[6px] border border-divider">
+        {state.status === "error" && (
+          <div className="card-paper mx-auto w-full max-w-4xl rounded-[6px] border border-divider">
             <EmptyState
               eyebrow="Something went wrong"
-              title="We couldn’t load the menu data right now."
-              message="Please refresh the page in a moment."
+              title="We couldn’t load this menu right now."
+              message="Please refresh the page in a moment. If it keeps happening, check the printed sheet at the mess."
               action={
                 <button
                   type="button"
@@ -187,62 +236,159 @@ export default function HostelPage({ hostel, index, menuState, date, onDateChang
           </div>
         )}
 
-        {menuData && (
+        {data && (
           <>
             <section aria-label="Date selector" className="border-t border-divider pt-5">
-              <DateStrip
-                selected={effectiveDate}
-                today={today}
-                hasData={(k) => hasHostelDateMenu(menuData, hostel.id, k)}
-                onChange={onDateChange}
-              />
+              <DateStrip selected={effectiveDate} today={today} hasData={() => true} onChange={onDateChange} />
             </section>
 
             <section aria-label="Meals" className="mt-6 sm:mt-8">
               <MealTabs
                 selected={meal}
                 onSelect={selectMeal}
-                timings={MEAL_PAGE_TIMINGS}
-                shortTimings={mealTimings}
+                timings={timingText}
+                shortTimings={shortTimingText}
                 badges={badges}
               />
 
               <div className="mt-5 sm:mt-7">
-                {!hasDateMenu ? (
-                  <div className="card-paper mx-auto w-full max-w-4xl rounded-[6px] border border-divider">
-                    <EmptyState
-                      eyebrow={fmt.long(effectiveDate)}
-                      title="Menu not yet published for this day."
-                    />
-                  </div>
-                ) : (
-                  <ErrorBoundary
-                    resetKey={`${effectiveDate}:${meal}`}
-                    fallback={
-                      <div className="card-paper mx-auto w-full max-w-4xl rounded-[6px] border border-divider">
-                        <EmptyState title="Menu not yet published for this day." />
-                      </div>
-                    }
-                  >
+                <ErrorBoundary
+                  resetKey={`${effectiveDate}:${meal}`}
+                  fallback={
+                    <div className="card-paper mx-auto w-full max-w-4xl rounded-[6px] border border-divider">
+                      <EmptyState title="This meal couldn’t be displayed." message="Please check the printed sheet at the mess." />
+                    </div>
+                  }
+                >
+                  {view ? (
                     <MenuList
                       meal={meal}
-                      items={items}
-                      timing={MEAL_PAGE_TIMINGS[meal]}
+                      view={view}
+                      timing={timingText[meal]}
+                      sheetLabel={timing?.timings[meal]?.sheetLabel}
                       badge={badges[meal]}
                       direction={direction}
                       panelKey={`${effectiveDate}:${meal}`}
-                      footnote={`${hostel.name} · ${fmt.long(effectiveDate)}`}
+                      footnote={`${hostel.name} · ${cycleLabel(cycle)}`}
                       onSwipe={swipe}
                     />
-                  </ErrorBoundary>
-                )}
+                  ) : (
+                    <div className="card-paper mx-auto w-full max-w-4xl rounded-[6px] border border-divider">
+                      <EmptyState title="This meal couldn’t be displayed." message="Please check the printed sheet at the mess." />
+                    </div>
+                  )}
+                </ErrorBoundary>
               </div>
+
+              <p className="mt-5 text-center font-serif text-sm text-ink-faint">
+                Menu approved by the Mess Student Representative Committee. Items may change if unavailable.
+              </p>
+
+              {pdfHref && (
+                <div className="mx-auto mt-7 flex max-w-2xl flex-col items-center gap-3 border-y border-divider py-5 text-center">
+                  <div className="flex flex-wrap items-center justify-center gap-3">
+                    {/* Desktop: opens full-screen PDF modal */}
+                    <button
+                      type="button"
+                      onClick={() => setPdfOpen(true)}
+                      className="hidden min-h-[44px] items-center gap-2 rounded-full border border-ink bg-paper-card px-5 py-2 font-mono text-[0.68rem] uppercase tracking-label text-ink transition-colors hover:bg-ink hover:text-paper md:inline-flex"
+                    >
+                      <FileText className="h-3.5 w-3.5" aria-hidden />
+                      View official timetable (PDF)
+                    </button>
+
+                    {/* Mobile: opens PDF directly in a new tab */}
+                    <a
+                      href={pdfHref}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-ink bg-paper-card px-5 py-2 font-mono text-[0.68rem] uppercase tracking-label text-ink transition-colors hover:bg-ink hover:text-paper md:hidden"
+                    >
+                      <FileText className="h-3.5 w-3.5" aria-hidden />
+                      View official timetable (PDF)
+                    </a>
+
+                    <a
+                      href={pdfHref}
+                      download="boys-hostel-official-menu.pdf"
+                      className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-divider bg-paper-card px-4 py-2 font-mono text-[0.65rem] uppercase tracking-label text-ink-soft transition-colors hover:border-ink hover:text-ink"
+                    >
+                      <Download className="h-3.5 w-3.5" aria-hidden />
+                      Download PDF
+                    </a>
+                  </div>
+                  <p className="font-serif text-xs text-ink-faint">
+                    Source: Boys Hostel Mess Menu, approved by the Mess Student Representative Committee.
+                  </p>
+                </div>
+              )}
             </section>
+
+            {data.notes && data.notes.length > 0 && (
+              <div className="mt-12">
+                <NotesFooter notes={data.notes} />
+              </div>
+            )}
+
+            {services && (
+              <ErrorBoundary resetKey={hostel.id} fallback={null}>
+                <MessServices services={services} />
+              </ErrorBoundary>
+            )}
           </>
         )}
 
         <Footer />
       </motion.div>
+
+      <AnimatePresence>
+        {pdfOpen && pdfHref && (
+          <motion.div
+            initial={{ opacity: 0 }}
+            animate={{ opacity: 1 }}
+            exit={{ opacity: 0 }}
+            transition={{ duration: 0.25 }}
+            role="dialog"
+            aria-modal="true"
+            aria-label="Official Boys Hostel Mess Menu PDF"
+            className="fixed inset-0 z-50 flex flex-col bg-ink/80 p-4 sm:p-6"
+          >
+            <div className="flex items-center justify-between gap-4 rounded-t-[6px] border border-divider bg-paper px-5 py-3">
+              <div className="min-w-0">
+                <span className="label block">Official Timetable</span>
+                <p className="truncate font-serif text-lg text-ink">
+                  {hostel.name} &mdash; Boys Hostel Mess Menu
+                </p>
+              </div>
+              <div className="flex shrink-0 items-center gap-2.5">
+                <a
+                  href={pdfHref}
+                  download="boys-hostel-official-menu.pdf"
+                  className="inline-flex min-h-[44px] items-center gap-2 rounded-full border border-divider bg-paper-card px-4 py-2 font-mono text-[0.65rem] uppercase tracking-label text-ink transition-colors hover:border-ink"
+                >
+                  <Download className="h-3.5 w-3.5" aria-hidden />
+                  Download PDF
+                </a>
+                <button
+                  type="button"
+                  onClick={() => setPdfOpen(false)}
+                  aria-label="Close official timetable modal"
+                  className="flex h-11 w-11 items-center justify-center rounded-full border border-divider bg-paper-card text-ink transition-colors hover:border-ink"
+                >
+                  <X className="h-4 w-4" aria-hidden />
+                </button>
+              </div>
+            </div>
+            <div className="min-h-0 flex-1 overflow-hidden rounded-b-[6px] border-x border-b border-divider bg-paper-card">
+              <iframe
+                src={pdfHref}
+                title="Boys Hostel Mess Menu Official PDF"
+                className="h-full w-full"
+              />
+            </div>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </div>
   );
 }

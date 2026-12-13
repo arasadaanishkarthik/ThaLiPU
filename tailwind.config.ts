@@ -14,9 +14,10 @@ const config: Config = {
         hairline: "#DDD3C5",
       },
       fontFamily: {
-        serif: ["var(--font-fraunces)", "Georgia", "serif"],
-        sans: ["var(--font-manrope)", "system-ui", "sans-serif"],
-        mono: ["var(--font-dm-mono)", "ui-monospace", "monospace"],
+        sans: ["var(--font-optitimes)"],
+        serif: ["var(--font-optitimes)"],
+        mono: ["var(--font-optitimes)"],
+        sloop: ["var(--font-sloop)"],
       },
       letterSpacing: { label: "0.18em" },
       transitionTimingFunction: { calm: "cubic-bezier(0.22, 1, 0.36, 1)" },

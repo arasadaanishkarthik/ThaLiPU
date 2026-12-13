@@ -27,8 +27,10 @@ export default function EmptyState({
       className="flex flex-col items-center px-4 py-10 text-center sm:py-16"
     >
       <MealIllustration meal="empty" draw className="h-16 w-16 text-ink-faint sm:h-20 sm:w-20" strokeWidth={1.3} />
-      {eyebrow && <span className="label mt-5">{eyebrow}</span>}
-      <h3 className="mt-3 max-w-md font-serif text-2xl italic leading-snug text-ink sm:text-[1.75rem]">
+      {eyebrow && (
+        <span className="mt-5 font-sloop text-[1.65rem] leading-none text-terracotta">{eyebrow}</span>
+      )}
+      <h3 className="mt-3 max-w-md font-serif text-2xl leading-snug text-ink sm:text-[1.75rem]">
         {title}
       </h3>
       {message && <p className="mt-2.5 max-w-sm text-sm leading-relaxed text-ink-soft">{message}</p>}

@@ -8,8 +8,10 @@ type Props = {
   id: string;
   index: number;
   name: string;
+  eyebrow: string;
   hint: string;
   hintMuted: boolean;
+  isServing?: boolean;
   hasMenu: boolean;
   isYours: boolean;
   isActive: boolean;
@@ -23,8 +25,10 @@ export default function HostelCard({
   id,
   index,
   name,
+  eyebrow,
   hint,
   hintMuted,
+  isServing = false,
   hasMenu,
   isYours,
   isActive,
@@ -65,9 +69,9 @@ export default function HostelCard({
         className="group relative flex h-full min-h-[12.25rem] w-full flex-col rounded-[4px] border border-divider bg-paper-card p-3 text-left sm:min-h-[16rem] sm:p-5 lg:min-h-[17.5rem]"
       >
         <span className="flex items-center justify-between gap-1.5">
-          <span className="label !text-[0.6rem] sm:!text-[0.68rem]">No. {num}</span>
+          <span className="label !text-[0.64rem] sm:!text-[0.7rem]">No. {num}</span>
           {isYours && (
-            <span className="inline-flex items-center gap-1 font-mono text-[0.54rem] uppercase tracking-label text-terracotta sm:gap-1.5 sm:text-[0.58rem]">
+            <span className="inline-flex items-center gap-1.5 font-mono text-[0.62rem] uppercase tracking-[0.14em] text-terracotta sm:text-[0.66rem]">
               <span className="h-1.5 w-1.5 rounded-full bg-saffron" aria-hidden />
               Yours
             </span>
@@ -80,8 +84,7 @@ export default function HostelCard({
           layoutId={isActive ? undefined : `hostel-num-${id}`}
           variants={{ rest: { x: 0, color: "#1F1B16" }, hover: { x: 6, color: "#C65D3B" } }}
           transition={{ duration: 0.45, ease: EASE }}
-          className="mt-2 block font-serif text-[clamp(2.5rem,11vw,4.75rem)] font-light leading-[0.88] tracking-tight sm:mt-4"
-          style={{ fontVariationSettings: '"opsz" 144, "SOFT" 50' }}
+          className="mt-2 block font-serif text-[clamp(2.5rem,11vw,4.75rem)] font-normal leading-[0.88] tracking-tight sm:mt-4"
         >
           {num}
         </motion.span>
@@ -105,19 +108,20 @@ export default function HostelCard({
           </span>
 
           <span className="mt-2.5 block sm:mt-3">
-            <span className="label block !text-[0.54rem] sm:!text-[0.58rem]">
-              {hasMenu ? "Today\u2019s Lunch" : "\u00a0"}
+            <span className="flex items-center gap-1.5 label !text-[0.62rem] sm:!text-[0.66rem]">
+              {isServing && <span className="h-1.5 w-1.5 shrink-0 rounded-full bg-olive" aria-hidden />}
+              <span className={`truncate ${isServing ? "text-olive" : ""}`}>{eyebrow}</span>
             </span>
             <span
-              className={`mt-1 line-clamp-2 block min-h-[2.6em] text-[0.74rem] leading-snug sm:text-[0.82rem] ${
-                hintMuted ? "font-serif italic text-ink-faint" : "text-ink-soft"
+              className={`mt-1 line-clamp-2 block min-h-[2.6em] text-[0.82rem] leading-snug sm:text-[0.9rem] ${
+                hintMuted ? "text-ink-faint" : "text-ink-soft"
               }`}
             >
               {hint}
             </span>
           </span>
 
-          <span className="mt-2.5 flex items-center justify-between border-t border-divider/70 pt-2 font-mono text-[0.56rem] uppercase tracking-label text-ink-faint transition-colors duration-300 group-hover:text-terracotta sm:mt-3 sm:pt-2.5 sm:text-[0.6rem]">
+          <span className="mt-2.5 flex items-center justify-between border-t border-divider/70 pt-2 font-mono text-[0.64rem] uppercase tracking-[0.14em] text-ink-faint transition-colors duration-300 group-hover:text-terracotta sm:mt-3 sm:pt-2.5 sm:text-[0.68rem]">
             <span>View Menu</span>
             <ArrowRight
               className="h-3 w-3 transition-transform duration-300 ease-calm group-hover:translate-x-0.5"

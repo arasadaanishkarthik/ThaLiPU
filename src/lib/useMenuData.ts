@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import { DEFAULT_MEAL_TIMINGS, type MenuJson } from "./messMenu";
+import { withBasePath } from "./paths";
 
 export type MenuLoadState =
   | { status: "loading"; data: null }
@@ -13,7 +14,7 @@ export function useMenuData(): MenuLoadState {
 
   useEffect(() => {
     let active = true;
-    fetch("/data/menu.json", { cache: "no-store" })
+    fetch(withBasePath("/data/menu.json"), { cache: "no-store" })
       .then(async (res) => {
         if (!res.ok) throw new Error(`HTTP ${res.status}`);
         const json = (await res.json()) as Partial<MenuJson>;

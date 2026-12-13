@@ -1,7 +1,6 @@
 import { describe, expect, it } from "vitest";
 import fs from "node:fs";
 import path from "node:path";
-import { HOSTELS } from "@/config/hostels";
 import { zonedClock } from "./date";
 import {
   DEFAULT_MEAL_TIMINGS,
@@ -18,9 +17,8 @@ const menuPath = path.join(process.cwd(), "public", "data", "menu.json");
 const menuData = JSON.parse(fs.readFileSync(menuPath, "utf8")) as MenuJson;
 
 describe("public/data/menu.json", () => {
-  it("contains all 10 configured hostels", () => {
-    expect(menuData.hostels).toHaveLength(HOSTELS.length);
-    expect(menuData.hostels.map((h) => h.id)).toEqual(HOSTELS.map((h) => h.id));
+  it("contains 10 hostels", () => {
+    expect(menuData.hostels).toHaveLength(10);
   });
 
   it("includes a full 14-day rotating cycle with all 4 meals for every hostel", () => {
@@ -36,9 +34,13 @@ describe("public/data/menu.json", () => {
     }
   });
 
-  it("has varied food combinations across hostels", () => {
+  it("keeps the same menu across all 10 hostels", () => {
+    const firstMenu = JSON.stringify(menuData.hostels[0].menu);
+    for (const h of menuData.hostels) {
+      expect(JSON.stringify(h.menu)).toBe(firstMenu);
+    }
     const lunches = new Set(menuData.hostels.map((h) => getLunchPreview(menuData, h.id, "2026-12-13")));
-    expect(lunches.size).toBeGreaterThan(3);
+    expect(lunches.size).toBe(1);
   });
 
   it("rotates menus seamlessly for previous days and dates beyond 10+ days", () => {

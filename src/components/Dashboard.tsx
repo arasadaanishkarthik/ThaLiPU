@@ -4,23 +4,18 @@ import { useEffect, useMemo } from "react";
 import Navbar from "./Navbar";
 import HeroSection from "./HeroSection";
 import SavedHostel from "./SavedHostel";
-import HostelGrid from "./HostelGrid";
+import HostelGrid, { type CardHint } from "./HostelGrid";
 import Footer from "./Footer";
 import { HOSTELS } from "@/config/hostels";
+import { HOLIDAYS, WEEK1_ANCHOR_SUNDAY } from "@/config/menuConfig";
 import { zonedClock } from "@/lib/date";
-import {
-  DEFAULT_MEAL_TIMINGS,
-  computeLiveMealStatus,
-  getHostelMealItems,
-  getLunchPreview,
-  hasHostelDateMenu,
-  type MenuJson,
-} from "@/lib/messMenu";
-import type { MenuLoadState } from "@/lib/useMenuData";
+import { liveMealPreview } from "@/lib/menuEngine";
+import { DEFAULT_MEAL_TIMINGS } from "@/lib/messMenu";
+import type { HostelDataState } from "@/lib/useHostelData";
 import { useNow } from "@/lib/useNow";
 
 type Props = {
-  menuState: MenuLoadState;
+  hostelData: (id: string) => HostelDataState;
   lastHostel: string | null;
   activeHostelId: string | null;
   onOpen: (id: string, el: HTMLElement) => void;
@@ -29,7 +24,7 @@ type Props = {
 };
 
 export default function Dashboard({
-  menuState,
+  hostelData,
   lastHostel,
   activeHostelId,
   onOpen,
@@ -38,9 +33,7 @@ export default function Dashboard({
 }: Props) {
   const now = useNow(1000);
   const clock = useMemo(() => (now ? zonedClock(now) : null), [now]);
-  const today = clock?.key ?? null;
-  const menuData: MenuJson | null = menuState.status === "ready" ? menuState.data : null;
-  const mealTimings = menuData?.mealTimings ?? DEFAULT_MEAL_TIMINGS;
+  const zoned = useMemo(() => (clock ? { key: clock.key, minutes: clock.totalMinutes } : null), [clock]);
 
   useEffect(() => {
     if (!playIntro) return;
@@ -48,60 +41,58 @@ export default function Dashboard({
     return () => clearTimeout(t);
   }, [playIntro, onIntroDone]);
 
-  const hintFor = (id: string): { text: string; muted?: boolean; hasMenu: boolean } => {
-    if (menuState.status === "loading" || !today) {
-      return { text: "Loading today\u2019s menu\u2026", muted: true, hasMenu: false };
+  const hintFor = (id: string): CardHint => {
+    const s = hostelData(id);
+    if (s.status === "none") {
+      return { eyebrow: "Coming soon", text: "Menu for this hostel will be published soon.", muted: true, hasMenu: false };
     }
-    if (menuState.status === "error") {
-      return { text: "Menu unavailable right now", muted: true, hasMenu: false };
+    if (s.status === "error") {
+      return { eyebrow: "Unavailable", text: "Menu unavailable right now", muted: true, hasMenu: false };
     }
-    const lunch = getLunchPreview(menuData, id, today);
-    if (lunch) {
-      return { text: lunch, hasMenu: true };
+    if (!zoned) {
+      return { eyebrow: "Today", text: "Loading menu\u2026", muted: true, hasMenu: true };
     }
-    const hasAny = hasHostelDateMenu(menuData, id, today);
-    return {
-      text: hasAny ? "No lunch listed today" : "Menu not yet published for this day.",
-      muted: true,
-      hasMenu: hasAny,
-    };
+    try {
+      const preview = liveMealPreview(s.data, zoned, WEEK1_ANCHOR_SUNDAY, HOLIDAYS);
+      if (preview) {
+        return {
+          eyebrow: `${preview.prefix} · ${preview.mealLabel}`,
+          text: preview.dishes,
+          isServing: preview.isServing,
+          hasMenu: true,
+        };
+      }
+      return { eyebrow: "Today", text: "No items listed for this meal", muted: true, hasMenu: true };
+    } catch {
+      return { eyebrow: "Unavailable", text: "Menu unavailable right now", muted: true, hasMenu: false };
+    }
   };
+
+  const featuredHostel = HOSTELS.find((h) => hostelData(h.id).status === "ready");
+  const featuredState = featuredHostel ? hostelData(featuredHostel.id) : null;
+  const featuredData = featuredState?.status === "ready" ? featuredState.data : null;
 
   const yours = lastHostel ? HOSTELS.find((h) => h.id === lastHostel) ?? null : null;
   const yoursIndex = yours ? HOSTELS.indexOf(yours) : -1;
-
-  const yoursPreview = useMemo(() => {
-    if (!yours || !today || !menuData || !clock) {
-      return { label: "Today\u2019s Menu", text: "Loading preview\u2026" };
-    }
-    const live = computeLiveMealStatus(clock.totalSeconds, mealTimings);
-    const activeMeal = live.currentMeal ?? live.nextMeal;
-    const items = getHostelMealItems(menuData, yours.id, today, activeMeal.meal);
-    if (items && items.length > 0) {
-      return {
-        label: live.currentMeal ? `${activeMeal.label} Now` : `Next · ${activeMeal.label}`,
-        text: items.slice(0, 3).join(", "),
-      };
-    }
-    const lunch = getLunchPreview(menuData, yours.id, today);
-    return {
-      label: "Today\u2019s Lunch",
-      text: lunch ?? "Menu not yet published for this day.",
-    };
-  }, [yours, today, menuData, clock, mealTimings]);
+  const yoursHint = yours ? hintFor(yours.id) : null;
 
   return (
     <main className="page-shell min-h-dvh pb-[max(3.5rem,env(safe-area-inset-bottom))]">
       <Navbar clock={clock} playIntro={playIntro} />
 
-      <HeroSection clock={clock} mealTimings={mealTimings} playIntro={playIntro} />
+      <HeroSection
+        clock={clock}
+        menuData={featuredData}
+        mealTimings={DEFAULT_MEAL_TIMINGS}
+        playIntro={playIntro}
+      />
 
-      {yours && (
+      {yours && yoursHint && (
         <SavedHostel
           hostel={yours}
           index={yoursIndex}
-          preview={yoursPreview.text}
-          previewLabel={yoursPreview.label}
+          preview={yoursHint.text}
+          previewLabel={yoursHint.eyebrow}
           playIntro={playIntro}
           onOpen={onOpen}
         />

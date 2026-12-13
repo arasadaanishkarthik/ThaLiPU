@@ -135,7 +135,7 @@ export default function CalendarPicker({ selected, today, hasData, onSelect }: P
               >
                 <ChevronLeft className="h-4 w-4" aria-hidden />
               </button>
-              <span className="font-serif text-lg italic text-ink" aria-live="polite">
+              <span className="font-serif text-lg text-ink" aria-live="polite">
                 {fmt.monthYear(view.y, view.m)}
               </span>
               <button

@@ -16,7 +16,11 @@ export default function MessServices({ services: s }: { services: NonNullable<Ho
             2026&ndash;27
           </h2>
         </div>
-        {s.tagline && <p className="font-serif text-lg italic text-ink-soft sm:text-xl">{s.tagline}</p>}
+        {s.tagline && (
+          <p className="font-sloop text-[clamp(1.55rem,4vw,2.1rem)] leading-none text-terracotta">
+            {s.tagline}
+          </p>
+        )}
       </div>
 
       <ul className="mt-6 grid gap-3 sm:grid-cols-2 sm:gap-4 lg:grid-cols-3">
@@ -48,14 +52,14 @@ export default function MessServices({ services: s }: { services: NonNullable<Ho
         <div className="mt-10 rounded-[6px] border border-hairline p-5 sm:p-8">
           <span className="label">{path.title ?? "How to opt in"}</span>
           <p className="mt-2 font-serif text-xl leading-snug sm:text-2xl">
-            For <em className="text-terracotta">{path.appliesTo.join(", ").replace(/, ([^,]*)$/, " and $1")}</em> only.
+            For <span className="text-terracotta">{path.appliesTo.join(", ").replace(/, ([^,]*)$/, " and $1")}</span> only.
           </p>
           <ol className="mt-6 flex flex-col gap-3 md:flex-row md:items-stretch md:gap-0">
             {path.steps.map((step, i) => (
               <li key={i} className="flex items-center md:flex-1">
                 <span className="flex w-full items-center gap-3 border-l-2 border-terracotta/70 bg-paper-deep/50 px-4 py-3 md:h-full md:flex-col md:items-start md:gap-2">
                   <span className="font-mono text-[0.62rem] uppercase tracking-label text-ink-faint">Step {i + 1}</span>
-                  <span className={`font-serif leading-snug ${i === path.steps.length - 1 ? "text-base italic" : "text-lg"}`}>{step}</span>
+                  <span className={`font-serif leading-snug ${i === path.steps.length - 1 ? "text-base text-ink-soft" : "text-lg"}`}>{step}</span>
                 </span>
                 {i < path.steps.length - 1 && (
                   <span aria-hidden className="hidden px-2 text-ink-faint md:block">
@@ -70,7 +74,7 @@ export default function MessServices({ services: s }: { services: NonNullable<Ho
       )}
 
       {s.cafeNote && (
-        <p className="mt-8 flex items-start gap-3 border-t border-hairline pt-5 font-serif text-lg italic text-ink-soft">
+        <p className="mt-8 flex items-start gap-3 border-t border-hairline pt-5 font-serif text-lg text-ink-soft">
           <span aria-hidden className="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-saffron" />
           {s.cafeNote}
         </p>

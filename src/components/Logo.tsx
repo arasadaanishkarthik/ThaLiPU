@@ -66,22 +66,21 @@ export default function Logo({ size = "md", showTagline = false, animate = false
 
         <span
           aria-hidden="true"
-          className={`inline-flex items-baseline font-serif font-medium leading-none tracking-[-0.02em] ${styles.text}`}
-          style={{ fontVariationSettings: '"opsz" 72, "SOFT" 20' }}
+          className={`inline-flex items-baseline font-serif font-normal leading-none tracking-[-0.02em] ${styles.text}`}
         >
           <motion.span {...baseMotion(0)} className="text-ink">
             Tha
           </motion.span>
-          <motion.span {...baseMotion(0.14, 5)} className="italic text-terracotta">
+          <motion.span {...baseMotion(0.14, 5)} className="text-terracotta">
             L
           </motion.span>
           <motion.span {...baseMotion(0.03)} className="text-ink">
             i
           </motion.span>
-          <motion.span {...baseMotion(0.2, 5)} className="italic text-terracotta">
+          <motion.span {...baseMotion(0.2, 5)} className="text-terracotta">
             P
           </motion.span>
-          <motion.span {...baseMotion(0.26, 5)} className="italic text-terracotta">
+          <motion.span {...baseMotion(0.26, 5)} className="text-terracotta">
             U
           </motion.span>
         </span>

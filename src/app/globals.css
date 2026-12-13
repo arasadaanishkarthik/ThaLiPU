@@ -2,15 +2,35 @@
 @tailwind components;
 @tailwind utilities;
 
+@font-face {
+  font-family: "Optitimes";
+  src: url("/ThaLiPU/fonts/optitimes/OPTITimes-Roman.otf") format("opentype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Sloop";
+  src: url("/ThaLiPU/fonts/sloop/Sloop-ScriptThree.ttf") format("truetype");
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 @layer base {
   :root {
     color-scheme: light;
+    --font-optitimes: "Optitimes", Georgia, "Times New Roman", serif;
+    --font-sloop: "Sloop", "Optitimes", cursive;
   }
   html {
     -webkit-tap-highlight-color: transparent;
+    font-family: var(--font-optitimes);
   }
   body {
-    font-feature-settings: "ss01", "kern";
+    font-family: var(--font-optitimes);
+    font-feature-settings: "kern";
   }
   /* Very subtle handmade paper grain over the entire viewport (~4% visual opacity). */
   body::before {
@@ -35,8 +55,17 @@
 }
 
 @layer components {
+  .font-primary {
+    font-family: var(--font-optitimes);
+  }
+  .font-accent {
+    font-family: var(--font-sloop);
+    font-style: normal;
+    font-weight: 400;
+  }
   .label {
-    @apply font-mono text-[0.68rem] uppercase tracking-label text-ink-faint;
+    font-family: var(--font-optitimes);
+    @apply text-[0.72rem] uppercase tracking-[0.14em] text-ink-faint;
   }
   .hairline {
     @apply border-hairline;

@@ -4,7 +4,7 @@ export default function Error({ reset }: { error: Error; reset: () => void }) {
   return (
     <main className="mx-auto flex min-h-dvh max-w-md flex-col items-center justify-center px-6 text-center">
       <span className="label">ThaLiPU</span>
-      <h1 className="mt-4 font-serif text-3xl italic">Something went wrong in the kitchen.</h1>
+      <h1 className="mt-4 font-serif text-3xl">Something went wrong in the kitchen.</h1>
       <p className="mt-3 text-sm leading-relaxed text-ink-soft">The menu couldn&rsquo;t be shown right now. Please try again in a moment.</p>
       <button
         type="button"

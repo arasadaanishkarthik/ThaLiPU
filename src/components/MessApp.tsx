@@ -6,7 +6,7 @@ import Dashboard from "./Dashboard";
 import HostelPage from "./HostelPage";
 import ErrorBoundary from "./ErrorBoundary";
 import { HOSTELS } from "@/config/hostels";
-import { useMenuData } from "@/lib/useMenuData";
+import { useHostelData } from "@/lib/useHostelData";
 import { isValidKey, todayKey } from "@/lib/date";
 
 const STORAGE_KEY = "thalipu-hostel";
@@ -15,7 +15,8 @@ const EASE = [0.22, 1, 0.36, 1] as const;
 
 function resolveHostelId(raw: string | null): string | null {
   if (!raw) return null;
-  const normalized = raw === "bh1" ? "h1" : raw;
+  // Map legacy h1..h10 ids cleanly to bh1..bh10
+  const normalized = /^h([1-9]|10)$/.test(raw) ? `b${raw}` : raw;
   return HOSTELS.some((h) => h.id === normalized) ? normalized : null;
 }
 
@@ -30,8 +31,9 @@ function readUrl() {
 }
 
 export default function MessApp() {
-  const menuState = useMenuData();
+  const hostelData = useHostelData();
   const [hostelId, setHostelId] = useState<string | null>(null);
+  /** null = automatic (today, or tomorrow after dinner); string = explicitly selected date. */
   const [date, setDate] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
   const [lastHostel, setLastHostel] = useState<string | null>(null);
@@ -121,7 +123,7 @@ export default function MessApp() {
       <LayoutGroup>
         <div inert={hostelId ? true : undefined} aria-hidden={hostelId ? true : undefined}>
           <Dashboard
-            menuState={menuState}
+            hostelData={hostelData}
             lastHostel={lastHostel}
             activeHostelId={hostelId}
             onOpen={open}
@@ -145,7 +147,7 @@ export default function MessApp() {
                 resetKey={hostelId}
                 fallback={
                   <div className="mx-auto max-w-md px-6 py-24 text-center">
-                    <p className="font-serif text-2xl italic text-ink">Sorry, this menu couldn&rsquo;t be displayed.</p>
+                    <p className="font-serif text-2xl text-ink">Sorry, this menu couldn&rsquo;t be displayed.</p>
                     <button
                       type="button"
                       onClick={close}
@@ -159,7 +161,7 @@ export default function MessApp() {
                 <HostelPage
                   hostel={hostelCfg}
                   index={HOSTELS.findIndex((h) => h.id === hostelId)}
-                  menuState={menuState}
+                  state={hostelData(hostelId)}
                   date={date}
                   onDateChange={changeDate}
                   onBack={close}

@@ -47,10 +47,7 @@ export default function SavedHostel({ hostel, index, preview, previewLabel, play
         <span className="hidden h-7 w-px bg-divider sm:block" aria-hidden />
 
         <div className="flex min-w-0 flex-1 items-baseline gap-3 sm:items-center sm:gap-5">
-          <span
-            className="shrink-0 font-serif text-2xl font-light leading-none text-ink sm:text-3xl"
-            style={{ fontVariationSettings: '"opsz" 144, "SOFT" 40' }}
-          >
+          <span className="shrink-0 font-serif text-2xl font-normal leading-none text-ink sm:text-3xl">
             {num}
           </span>
 
@@ -58,15 +55,15 @@ export default function SavedHostel({ hostel, index, preview, previewLabel, play
             <span className="block truncate font-serif text-lg leading-tight text-ink sm:text-xl">
               {hostel.name}
             </span>
-            <span className="mt-0.5 block truncate text-xs text-ink-faint sm:text-sm">
-              <span className="font-mono text-[0.6rem] uppercase tracking-label text-ink-soft">{previewLabel}</span>
+            <span className="mt-0.5 block truncate text-[0.84rem] text-ink-faint sm:text-[0.92rem]">
+              <span className="font-mono text-[0.66rem] uppercase tracking-[0.12em] text-ink-soft">{previewLabel}</span>
               {" · "}
               {preview}
             </span>
           </div>
         </div>
 
-        <span className="hidden shrink-0 items-center gap-1.5 font-mono text-[0.66rem] uppercase tracking-label text-ink transition-colors group-hover:text-terracotta sm:inline-flex">
+        <span className="hidden shrink-0 items-center gap-1.5 font-mono text-[0.7rem] uppercase tracking-[0.14em] text-ink transition-colors group-hover:text-terracotta sm:inline-flex">
           <span>View Menu</span>
           <ArrowRight className="h-3.5 w-3.5 transition-transform duration-300 ease-calm group-hover:translate-x-1" aria-hidden />
         </span>

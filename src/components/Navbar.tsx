@@ -24,15 +24,15 @@ export default function Navbar({ clock, playIntro }: Props) {
           <Logo size="md" animate={playIntro} />
         </div>
 
-        <p className="hidden text-center font-mono text-[0.65rem] uppercase tracking-[0.15em] text-ink-faint md:block">
+        <p className="hidden text-center font-mono text-[0.72rem] uppercase tracking-[0.14em] text-ink-faint md:block">
           {SITE.tagline}
         </p>
 
         <div className="flex min-w-0 shrink-0 flex-col items-end gap-0.5 sm:flex-row sm:items-center sm:gap-3.5">
-          <span className="whitespace-nowrap font-mono text-[0.6rem] uppercase tracking-[0.12em] text-ink-faint sm:hidden">
+          <span className="whitespace-nowrap font-mono text-[0.65rem] uppercase tracking-[0.12em] text-ink-faint sm:hidden">
             {clock ? `${fmt.weekdayShort(clock.key)}, ${fmt.dayNum(clock.key)} ${fmt.monthShort(clock.key)}` : "\u00a0"}
           </span>
-          <span className="hidden whitespace-nowrap font-mono text-[0.66rem] uppercase tracking-label text-ink-faint sm:inline-block">
+          <span className="hidden whitespace-nowrap font-mono text-[0.72rem] uppercase tracking-[0.14em] text-ink-faint sm:inline-block">
             {clock ? fmt.long(clock.key) : "\u00a0"}
           </span>
 

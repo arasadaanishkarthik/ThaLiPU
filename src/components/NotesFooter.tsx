@@ -19,7 +19,7 @@ export default function NotesFooter({ notes }: { notes: string[] }) {
         className="group flex w-full items-center justify-between gap-4 py-5 text-left"
       >
         <span className="flex items-baseline gap-3">
-          <span className="font-serif text-xl italic sm:text-2xl">Notes</span>
+          <span className="font-serif text-xl sm:text-2xl">Notes</span>
           <span className="label">{String(notes.length).padStart(2, "0")} from the mess sheet</span>
         </span>
         <motion.span

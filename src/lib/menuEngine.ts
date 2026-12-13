@@ -2,7 +2,7 @@
  * Pure menu logic: no React, no browser APIs. Everything the UI shows comes
  * through here, and src/lib/menuEngine.test.ts checks it against the sheet.
  */
-import { addDays, daysBetween, monthOf, weekdayIndex } from "./date";
+import { addDays, daysBetween, monthOf, weekdayIndex, type ZonedClock } from "./date";
 import { MEALS } from "./meals";
 import type { DayKey, HostelMenuData, MealKey, MenuEntry, PeriodKey, Timing, TimingSet, WeekKey } from "./types";
 
@@ -196,7 +196,154 @@ export function liveState(data: HostelMenuData, now: { key: string; minutes: num
   return { date: tomorrow, meal: "breakfast", status: "next", startsAt: timingsFor(data, tomorrow, holidays).timings.breakfast.start };
 }
 
+export type DetailedLiveStatus = {
+  currentMeal: { meal: MealKey; label: string; timing: string; startLabel: string; endLabel: string } | null;
+  nextMeal: { meal: MealKey; label: string; timing: string; startLabel: string; date: string; isTomorrow: boolean };
+  secondsUntilNext: number;
+};
+
+/** Exact second-level status and countdown against the hostel's workingDays / sundaysHolidays timings. */
+export function detailedLiveStatus(
+  data: HostelMenuData,
+  clock: ZonedClock,
+  holidays: readonly string[]
+): DetailedLiveStatus {
+  const { timings } = timingsFor(data, clock.key, holidays);
+  const ranges = MEALS.map((m) => {
+    const t = timings[m.key];
+    const startMin = clockToMinutes(t.start) ?? 0;
+    const endMin = clockToMinutes(t.end) ?? 0;
+    return {
+      meal: m.key,
+      label: m.label,
+      timing: formatTiming(t),
+      startLabel: t.start,
+      endLabel: t.end,
+      startSeconds: startMin * 60,
+      endSeconds: endMin * 60,
+    };
+  });
+
+  for (let i = 0; i < ranges.length; i++) {
+    const r = ranges[i];
+    if (clock.totalSeconds >= r.startSeconds && clock.totalSeconds < r.endSeconds) {
+      const nextIdx = (i + 1) % ranges.length;
+      const isTomorrow = i === ranges.length - 1;
+      const nextDate = isTomorrow ? addDays(clock.key, 1) : clock.key;
+      const nextTiming = isTomorrow
+        ? timingsFor(data, nextDate, holidays).timings.breakfast
+        : timings[ranges[nextIdx].meal];
+      const nextStartSec = (clockToMinutes(nextTiming.start) ?? 0) * 60;
+      const secondsUntilNext = isTomorrow
+        ? 86_400 - clock.totalSeconds + nextStartSec
+        : nextStartSec - clock.totalSeconds;
+
+      return {
+        currentMeal: {
+          meal: r.meal,
+          label: r.label,
+          timing: r.timing,
+          startLabel: r.startLabel,
+          endLabel: r.endLabel,
+        },
+        nextMeal: {
+          meal: ranges[nextIdx].meal,
+          label: ranges[nextIdx].label,
+          timing: formatTiming(nextTiming),
+          startLabel: nextTiming.start,
+          date: nextDate,
+          isTomorrow,
+        },
+        secondsUntilNext,
+      };
+    }
+
+    if (clock.totalSeconds < r.startSeconds) {
+      return {
+        currentMeal: null,
+        nextMeal: {
+          meal: r.meal,
+          label: r.label,
+          timing: r.timing,
+          startLabel: r.startLabel,
+          date: clock.key,
+          isTomorrow: false,
+        },
+        secondsUntilNext: r.startSeconds - clock.totalSeconds,
+      };
+    }
+  }
+
+  const tomorrow = addDays(clock.key, 1);
+  const tomBreakfast = timingsFor(data, tomorrow, holidays).timings.breakfast;
+  const tomStartSec = (clockToMinutes(tomBreakfast.start) ?? 0) * 60;
+  return {
+    currentMeal: null,
+    nextMeal: {
+      meal: "breakfast",
+      label: "Breakfast",
+      timing: formatTiming(tomBreakfast),
+      startLabel: tomBreakfast.start,
+      date: tomorrow,
+      isTomorrow: true,
+    },
+    secondsUntilNext: 86_400 - clock.totalSeconds + tomStartSec,
+  };
+}
+
 /* ───────────────────────── Small helpers ───────────────────────── */
+
+/** Concise dish list for a given meal on a date (used in dashboard live previews). */
+export function mealHighlights(data: HostelMenuData, dateKey: string, meal: MealKey, anchorSunday: string): string | null {
+  const rows = resolveEntries(data, dateKey, meal, anchorSunday);
+  let picked: Row[];
+  if (meal === "breakfast") {
+    picked = rows.filter((r) => r.slot.startsWith("Breakfast-Item"));
+  } else if (meal === "snacks") {
+    picked = rows.filter((r) => r.slot === "Snack" || r.slot === "Beverage 1" || r.slot === "Beverage 2");
+  } else {
+    picked = rows.filter((r) => r.slotLabel === "Main veg" || r.slotLabel === "Lentils");
+  }
+  const names = (picked.length ? picked : rows).slice(0, 3).map((r) => r.text);
+  if (!names.length) return null;
+  if (names.length === 1) return names[0];
+  if (names.length === 2) return `${names[0]}, ${names[1]}`;
+  return `${names[0]}, ${names[1]}, ${names[2]}`;
+}
+
+export type LivePreview = {
+  prefix: string;
+  mealLabel: string;
+  dishes: string;
+  isServing: boolean;
+  fullText: string;
+};
+
+/** Live preview line for dashboard cards, e.g. "Serving now · Lunch: Chana Masala, Baingan Bharta". */
+export function liveMealPreview(
+  data: HostelMenuData,
+  now: { key: string; minutes: number },
+  anchorSunday: string,
+  holidays: readonly string[]
+): LivePreview | null {
+  const live = liveState(data, now, holidays);
+  const mealLabel = MEALS.find((m) => m.key === live.meal)?.label ?? live.meal;
+  const dishes = mealHighlights(data, live.date, live.meal, anchorSunday);
+  if (!dishes) return null;
+  const prefix =
+    live.status === "serving"
+      ? "Serving now"
+      : live.date === now.key
+        ? "Up next"
+        : "Tomorrow";
+  return {
+    prefix,
+    mealLabel,
+    dishes,
+    isServing: live.status === "serving",
+    fullText: `${prefix} · ${mealLabel}: ${dishes}`,
+  };
+}
 
 /** A short "today's lunch" hint for dashboard cards: the main dishes, as written. */
 export function lunchHint(data: HostelMenuData, dateKey: string, anchorSunday: string): string | null {
