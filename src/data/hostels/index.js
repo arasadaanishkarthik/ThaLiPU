@@ -14,12 +14,12 @@ export const menus = {
  * Single source of truth for all campus hostels.
  */
 export const hostels = [
-  { id: "bh1", name: "Boys Hostel 1", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf" },
-  { id: "bh2", name: "Boys Hostel 2", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf" },
+  { id: "bh1", name: "Boys Hostel 1", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf", image: "/hostels/bh1.jpeg" },
+  { id: "bh2", name: "Boys Hostel 2", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf", image: "/hostels/bh2.jpeg" },
   { id: "bh3", name: "Boys Hostel 3", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf" },
   { id: "bh4", name: "Boys Hostel 4", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf" },
   { id: "bh5", name: "Boys Hostel 5", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf" },
-  { id: "bh6", name: "Boys Hostel 6", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf" },
+  { id: "bh6", name: "Boys Hostel 6", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf", image: "/hostels/bh6.jpeg" },
   { id: "bh7", name: "Boys Hostel 7", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf" },
   { id: "bh8", name: "Boys Hostel 8", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf" },
   { id: "bh9", name: "Boys Hostel 9", menuId: "boys-hostel-menu", officialPdf: "/menus/boys-hostel-official-menu.pdf" },

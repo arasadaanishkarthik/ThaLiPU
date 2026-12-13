@@ -5,6 +5,7 @@ export type HostelEntry = {
   name: string;
   menuId?: string | null;
   officialPdf?: string | null;
+  image?: string | null;
 };
 
 export declare const menus: Record<string, HostelMenuData>;

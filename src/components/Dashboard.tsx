@@ -16,18 +16,22 @@ import { useNow } from "@/lib/useNow";
 
 type Props = {
   hostelData: (id: string) => HostelDataState;
-  lastHostel: string | null;
+  defaultHostel: string | null;
   activeHostelId: string | null;
   onOpen: (id: string, el: HTMLElement) => void;
+  onSetDefaultHostel: (id: string) => void;
+  onClearDefaultHostel: () => void;
   playIntro: boolean;
   onIntroDone: () => void;
 };
 
 export default function Dashboard({
   hostelData,
-  lastHostel,
+  defaultHostel,
   activeHostelId,
   onOpen,
+  onSetDefaultHostel,
+  onClearDefaultHostel,
   playIntro,
   onIntroDone,
 }: Props) {
@@ -72,7 +76,7 @@ export default function Dashboard({
   const featuredState = featuredHostel ? hostelData(featuredHostel.id) : null;
   const featuredData = featuredState?.status === "ready" ? featuredState.data : null;
 
-  const yours = lastHostel ? HOSTELS.find((h) => h.id === lastHostel) ?? null : null;
+  const yours = defaultHostel ? HOSTELS.find((h) => h.id === defaultHostel) ?? null : null;
   const yoursIndex = yours ? HOSTELS.indexOf(yours) : -1;
   const yoursHint = yours ? hintFor(yours.id) : null;
 
@@ -87,21 +91,22 @@ export default function Dashboard({
         playIntro={playIntro}
       />
 
-      {yours && yoursHint && (
-        <SavedHostel
-          hostel={yours}
-          index={yoursIndex}
-          preview={yoursHint.text}
-          previewLabel={yoursHint.eyebrow}
-          playIntro={playIntro}
-          onOpen={onOpen}
-        />
-      )}
+      <SavedHostel
+        hostels={HOSTELS}
+        hostel={yours}
+        index={yoursIndex}
+        preview={yoursHint?.text ?? ""}
+        previewLabel={yoursHint?.eyebrow ?? ""}
+        playIntro={playIntro}
+        onOpen={onOpen}
+        onSelectDefault={onSetDefaultHostel}
+        onClearDefault={onClearDefaultHostel}
+      />
 
       <HostelGrid
         hostels={HOSTELS}
         hintFor={hintFor}
-        lastHostel={lastHostel}
+        defaultHostel={defaultHostel}
         activeHostelId={activeHostelId}
         playIntro={playIntro}
         onOpen={onOpen}

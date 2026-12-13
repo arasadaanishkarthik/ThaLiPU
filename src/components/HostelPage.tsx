@@ -1,7 +1,7 @@
 "use client";
 
 import { AnimatePresence, motion } from "framer-motion";
-import { ArrowLeft, Download, FileText, X } from "lucide-react";
+import { ArrowLeft, Bookmark, BookmarkCheck, Download, FileText, X } from "lucide-react";
 import { useEffect, useMemo, useRef, useState } from "react";
 import DateStrip from "./DateStrip";
 import MealTabs, { type Badge } from "./MealTabs";
@@ -36,13 +36,26 @@ type Props = {
   state: HostelDataState;
   /** null = automatic (today, or tomorrow after dinner); string = chosen date. */
   date: string | null;
+  isDefault: boolean;
+  onSetDefault: () => void;
+  onClearDefault: () => void;
   onDateChange: (key: string) => void;
   onBack: () => void;
 };
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
-export default function HostelPage({ hostel, index, state, date, onDateChange, onBack }: Props) {
+export default function HostelPage({
+  hostel,
+  index,
+  state,
+  date,
+  isDefault,
+  onSetDefault,
+  onClearDefault,
+  onDateChange,
+  onBack,
+}: Props) {
   const now = useNow(1000);
   const zoned = useMemo(() => zonedNow(now ?? new Date()), [now]);
   const today = zoned.key;
@@ -137,6 +150,7 @@ export default function HostelPage({ hostel, index, state, date, onDateChange, o
   const rel = relativeLabel(effectiveDate, today);
   const services = data?.messServices2026_27;
   const pdfHref = hostel.officialPdf ? withBasePath(hostel.officialPdf) : null;
+  const headerImage = hostel.image ? withBasePath(hostel.image) : null;
 
   return (
     <div ref={rootRef} tabIndex={-1} className="min-h-dvh outline-none">
@@ -174,36 +188,105 @@ export default function HostelPage({ hostel, index, state, date, onDateChange, o
         transition={{ duration: 0.45, delay: 0.14, ease: EASE }}
         className="page-shell pb-[max(4rem,env(safe-area-inset-bottom))]"
       >
-        <header className="flex items-end gap-4 pb-6 pt-5 sm:gap-8 sm:pb-9 sm:pt-10">
+        <header
+          className={
+            headerImage
+              ? "relative mb-6 mt-4 flex items-end gap-4 overflow-hidden rounded-[6px] border border-divider bg-ink px-5 py-6 sm:mb-8 sm:mt-6 sm:gap-8 sm:px-8 sm:py-9"
+              : "flex items-end gap-4 pb-6 pt-5 sm:gap-8 sm:pb-9 sm:pt-10"
+          }
+        >
+          {headerImage && (
+            <>
+              <img
+                src={headerImage}
+                alt=""
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[center_22%]"
+              />
+              <span
+                aria-hidden
+                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1A1410]/92 via-[#1A1410]/68 to-[#1A1410]/40"
+              />
+            </>
+          )}
           <motion.span
             aria-hidden
             layout="position"
             layoutId={`hostel-num-${hostel.id}`}
-            className="font-serif text-[clamp(3.25rem,14vw,7.5rem)] font-normal leading-[0.8] tracking-tight text-terracotta"
+            className={`relative z-10 font-serif text-[clamp(3.25rem,14vw,7.5rem)] font-normal leading-[0.8] tracking-tight ${
+              headerImage ? "text-saffron-soft" : "text-terracotta"
+            }`}
           >
             {num}
           </motion.span>
-          <div className="min-w-0 pb-0.5 sm:pb-1">
-            <span className="label">No. {num} &middot; Mess</span>
+          <div className="relative z-10 min-w-0 pb-0.5 sm:pb-1">
+            <span className={`label ${headerImage ? "!text-paper/80" : ""}`}>No. {num} &middot; Mess</span>
             <motion.h1
               layout="position"
               layoutId={`hostel-name-${hostel.id}`}
-              className="mt-1 font-serif text-[clamp(1.75rem,7vw,3.5rem)] leading-[1.04] tracking-[-0.01em] text-ink"
+              className={`mt-1 font-serif text-[clamp(1.75rem,7vw,3.5rem)] leading-[1.04] tracking-[-0.01em] ${
+                headerImage ? "text-paper-card" : "text-ink"
+              }`}
             >
               {hostel.name}
             </motion.h1>
             {data && (
               <>
-                <p className="mt-1.5 font-serif text-[clamp(0.95rem,3vw,1.125rem)] text-ink-soft sm:mt-2">
+                <p
+                  className={`mt-1.5 font-serif text-[clamp(0.95rem,3vw,1.125rem)] sm:mt-2 ${
+                    headerImage ? "text-paper/90" : "text-ink-soft"
+                  }`}
+                >
                   {rel ? `${rel}, ` : ""}
                   {fmt.long(effectiveDate)}
                 </p>
-                <p className="label mt-2 flex flex-wrap gap-x-3 gap-y-1">
-                  <span className="!text-ink">{cycleLabel(cycle)}</span>
+                <p className={`label mt-2 flex flex-wrap gap-x-3 gap-y-1 ${headerImage ? "!text-paper/75" : ""}`}>
+                  <span className={headerImage ? "!text-paper-card" : "!text-ink"}>{cycleLabel(cycle)}</span>
                   {timing?.set === "sundaysHolidays" && <span>Sunday / holiday timings</span>}
                 </p>
               </>
             )}
+            <div className="mt-3 flex flex-wrap items-center gap-2">
+              {isDefault ? (
+                <>
+                  <span
+                    className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 font-mono text-[0.65rem] uppercase tracking-label ${
+                      headerImage
+                        ? "border-saffron-soft/60 bg-ink/70 text-saffron-soft"
+                        : "border-terracotta/40 bg-terracotta/10 text-terracotta"
+                    }`}
+                  >
+                    <BookmarkCheck className="h-3.5 w-3.5" aria-hidden />
+                    Default hostel
+                  </span>
+                  <button
+                    type="button"
+                    onClick={onClearDefault}
+                    className={`inline-flex min-h-[36px] items-center gap-1 rounded-full border px-3 py-1.5 font-mono text-[0.62rem] uppercase tracking-label transition-colors ${
+                      headerImage
+                        ? "border-white/30 bg-ink/60 text-paper/85 hover:border-paper-card hover:text-paper-card"
+                        : "border-divider bg-paper-card text-ink-soft hover:border-ink hover:text-ink"
+                    }`}
+                  >
+                    <X className="h-3 w-3" aria-hidden />
+                    Remove
+                  </button>
+                </>
+              ) : (
+                <button
+                  type="button"
+                  onClick={onSetDefault}
+                  className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 font-mono text-[0.65rem] uppercase tracking-label transition-colors ${
+                    headerImage
+                      ? "border-white/35 bg-ink/65 text-paper-card hover:border-saffron-soft hover:text-saffron-soft"
+                      : "border-divider bg-paper-card text-ink hover:border-terracotta/60 hover:text-terracotta"
+                  }`}
+                >
+                  <Bookmark className="h-3.5 w-3.5" aria-hidden />
+                  Set as default hostel
+                </button>
+              )}
+            </div>
           </div>
         </header>
 

@@ -14,7 +14,7 @@ export type CardHint = {
 type Props = {
   hostels: HostelConfig[];
   hintFor: (id: string) => CardHint;
-  lastHostel: string | null;
+  defaultHostel: string | null;
   activeHostelId: string | null;
   playIntro: boolean;
   onOpen: (id: string, el: HTMLElement) => void;
@@ -23,7 +23,7 @@ type Props = {
 export default function HostelGrid({
   hostels,
   hintFor,
-  lastHostel,
+  defaultHostel,
   activeHostelId,
   playIntro,
   onOpen,
@@ -59,7 +59,8 @@ export default function HostelGrid({
               hintMuted={!!hint.muted}
               isServing={!!hint.isServing}
               hasMenu={hint.hasMenu}
-              isYours={h.id === lastHostel}
+              image={h.image}
+              isDefault={h.id === defaultHostel}
               isActive={h.id === activeHostelId}
               intro={playIntro}
               onOpen={onOpen}

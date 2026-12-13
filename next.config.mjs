@@ -1,5 +1,6 @@
 /** @type {import('next').NextConfig} */
-const basePath = "/ThaLiPU";
+const isProd = process.env.NODE_ENV === "production";
+const basePath = isProd ? "/ThaLiPU" : "";
 
 const nextConfig = {
   output: "export",

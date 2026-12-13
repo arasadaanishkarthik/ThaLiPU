@@ -8,17 +8,14 @@ import ErrorBoundary from "./ErrorBoundary";
 import { HOSTELS } from "@/config/hostels";
 import { useHostelData } from "@/lib/useHostelData";
 import { isValidKey, todayKey } from "@/lib/date";
+import {
+  clearDefaultHostel as clearStoredDefaultHostel,
+  readDefaultHostel,
+  resolveHostelId,
+  saveDefaultHostel,
+} from "@/lib/defaultHostel";
 
-const STORAGE_KEY = "thalipu-hostel";
-const LEGACY_STORAGE_KEYS = ["mess-register-hostel", "mess:lastHostel", "messora:lastHostel"] as const;
 const EASE = [0.22, 1, 0.36, 1] as const;
-
-function resolveHostelId(raw: string | null): string | null {
-  if (!raw) return null;
-  // Map legacy h1..h10 ids cleanly to bh1..bh10
-  const normalized = /^h([1-9]|10)$/.test(raw) ? `b${raw}` : raw;
-  return HOSTELS.some((h) => h.id === normalized) ? normalized : null;
-}
 
 function readUrl() {
   const p = new URLSearchParams(window.location.search);
@@ -36,7 +33,7 @@ export default function MessApp() {
   /** null = automatic (today, or tomorrow after dinner); string = explicitly selected date. */
   const [date, setDate] = useState<string | null>(null);
   const [ready, setReady] = useState(false);
-  const [lastHostel, setLastHostel] = useState<string | null>(null);
+  const [defaultHostel, setDefaultHostelState] = useState<string | null>(null);
   const [introPlayed, setIntroPlayed] = useState(false);
   const pushed = useRef(false);
 
@@ -45,26 +42,7 @@ export default function MessApp() {
     setDate(url.date);
     setHostelId(url.hostel);
     setReady(true);
-
-    try {
-      let saved = resolveHostelId(localStorage.getItem(STORAGE_KEY));
-      if (!saved) {
-        for (const oldKey of LEGACY_STORAGE_KEYS) {
-          const candidate = resolveHostelId(localStorage.getItem(oldKey));
-          if (candidate) {
-            saved = candidate;
-            localStorage.setItem(STORAGE_KEY, candidate);
-            break;
-          }
-        }
-      }
-      if (url.hostel) {
-        localStorage.setItem(STORAGE_KEY, url.hostel);
-        setLastHostel(url.hostel);
-      } else if (saved) {
-        setLastHostel(saved);
-      }
-    } catch {}
+    setDefaultHostelState(readDefaultHostel());
 
     const onPop = () => {
       const u = readUrl();
@@ -86,12 +64,20 @@ export default function MessApp() {
   const open = useCallback((id: string) => {
     setHostelId(id);
     setDate(null);
-    setLastHostel(id);
-    try {
-      localStorage.setItem(STORAGE_KEY, id);
-    } catch {}
     window.history.pushState(null, "", `?hostel=${id}`);
     pushed.current = true;
+  }, []);
+
+  const setDefaultHostel = useCallback((id: string) => {
+    const saved = saveDefaultHostel(id);
+    if (saved) {
+      setDefaultHostelState(saved);
+    }
+  }, []);
+
+  const clearDefaultHostel = useCallback(() => {
+    clearStoredDefaultHostel();
+    setDefaultHostelState(null);
   }, []);
 
   const close = useCallback(() => {
@@ -124,9 +110,11 @@ export default function MessApp() {
         <div inert={hostelId ? true : undefined} aria-hidden={hostelId ? true : undefined}>
           <Dashboard
             hostelData={hostelData}
-            lastHostel={lastHostel}
+            defaultHostel={defaultHostel}
             activeHostelId={hostelId}
             onOpen={open}
+            onSetDefaultHostel={setDefaultHostel}
+            onClearDefaultHostel={clearDefaultHostel}
             playIntro={!introPlayed}
             onIntroDone={() => setIntroPlayed(true)}
           />
@@ -163,6 +151,9 @@ export default function MessApp() {
                   index={HOSTELS.findIndex((h) => h.id === hostelId)}
                   state={hostelData(hostelId)}
                   date={date}
+                  isDefault={defaultHostel === hostelId}
+                  onSetDefault={() => setDefaultHostel(hostelId)}
+                  onClearDefault={clearDefaultHostel}
                   onDateChange={changeDate}
                   onBack={close}
                 />
