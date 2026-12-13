@@ -1,0 +1,2684 @@
+{
+  "hostel": {
+    "id": "bh1",
+    "name": "Boys Hostel 1",
+    "shortName": "BH1"
+  },
+  "title": "Boys Hostel Mess Menu",
+  "source": "Transcribed from the official sheet 'PDF of Boys Mess Menu and Services.pdf' (page 1: menu, page 2: Mess Services 2026–2027).",
+  "cycle": {
+    "lengthDays": 14,
+    "weeks": [
+      "week1",
+      "week2"
+    ]
+  },
+  "timings": {
+    "workingDays": {
+      "breakfast": {
+        "start": "07:30 AM",
+        "end": "09:30 AM"
+      },
+      "lunch": {
+        "start": "11:30 AM",
+        "end": "03:00 PM"
+      },
+      "snacks": {
+        "start": "05:00 PM",
+        "end": "06:30 PM",
+        "sheetLabel": "Tea"
+      },
+      "dinner": {
+        "start": "07:30 PM",
+        "end": "09:30 PM"
+      }
+    },
+    "sundaysHolidays": {
+      "breakfast": {
+        "start": "08:00 AM",
+        "end": "10:00 AM"
+      },
+      "lunch": {
+        "start": "12:30 PM",
+        "end": "03:00 PM"
+      },
+      "snacks": {
+        "start": "05:00 PM",
+        "end": "06:30 PM",
+        "sheetLabel": "Tea"
+      },
+      "dinner": {
+        "start": "07:30 PM",
+        "end": "09:30 PM"
+      }
+    }
+  },
+  "menu": {
+    "week1": {
+      "sunday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Stuffed Mix Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Packed Curd"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Cold Sandwich"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Mysore Bonda"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "South Tomato Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": null
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "White Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Kara Kuzhambu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Cabbage Poriyal"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Puliyodharai"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Pindi Chhole"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Aloo Pyaz Masaledar"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Boondi Raita"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti and Bhatura"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Pickled Salad"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Kulcha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Nutri Gravy"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Coffee"
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Mysore Sambhar"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "south"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Moong Chhilka Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Matar Nutri"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Bhuna Onion Pulao"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Fryums"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Gulab Jamun"
+          }
+        ]
+      },
+      "monday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Aloo Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Pickle"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Veg. Stuffed Toast"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Idli with Sambhar"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Coconut Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": "Milk Dalia"
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "Brown Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": null
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Mudha Pappu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Tomato Meal Maker"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Dal Milijuli"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "north"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Veg Pulao"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Plain Curd"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Fryums"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Bread Roll"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Lemon Water",
+            "seasonalNote": "Served April–September; coffee is served October–March."
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Majjiga Pulusu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Donda Kaya Fry"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Soya Biryani"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Yellow Dal Fry"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Palak Paneer / Kadai Paneer"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti and Missi Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Green Salad"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Semiya Kheer"
+          }
+        ]
+      },
+      "tuesday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Poori"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Aloo Curry"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Black Chana Masala"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Tomato Bath"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Peanut Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": null
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "White Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": null
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": "Banana"
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Vankaya Curry"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Mor Kuzhambu"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Lemon Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Rajma"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Mix Veg"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Fruit Raita"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Green Salad"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Vada Pav"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Coffee"
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Beerakaya Pappu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Vada Curry"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Sabut Masoor Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Mushroom Matar / Methi Malai Matar"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Veg Dum Biryani"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Green Salad"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Besan Burfi"
+          }
+        ]
+      },
+      "wednesday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Kulcha (Toasted)"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Chana / Matar Gravy"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Vermicelli Upma"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Mix Veg Utthapam"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Coconut Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": "Vegetable Dalia"
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "Brown Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Tomato Pappu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Veg 65 / Mirchi Bajji"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Bisi Belle Bath"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Yellow Dal Fry"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "north"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Jeera Onion Pulao"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Lauki Mint Raita"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Fryums"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Bombay Sandwich"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Rooh Afza",
+            "seasonalNote": "Served April–September; coffee is served October–March."
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Tamarind Rasam"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Potato Peas Poriyal"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Maah Ki Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Aloo Bengan Chokha"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Jeera Rice"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti / Litti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Fryums"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Rasgulla"
+          }
+        ]
+      },
+      "thursday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Plain Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Aloo Bhujia"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Vegetable Macroni"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Minapa Punugulu"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "South Tomato Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": null
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "White Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": null
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Pachi Pulusu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "south"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Punjabi Kadhi Pakoda"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Aloo Matar Gravy"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Majjiga Pulusu"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Green Salad"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Hakka Noodles"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Coffee"
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Kandhi Pappu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Meal Maker Curry"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Dal Palak"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Paneer Do Pyaza"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Matar Pulao"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Green Salad"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Moong Dal Halwa / Ice Cream"
+          }
+        ]
+      },
+      "friday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Stuffed Mooli / Onion Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Packed Curd"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Aloo Bonda"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Vegetable Rawa Upma"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Gojju"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": "Mix Dal Sprouts"
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "Brown Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": null
+          },
+          {
+            "slot": "Fruits",
+            "item": "Mixed Cut Fruits"
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Sambhar"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Bagara Baingan"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Black Chana"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Mix Veg Kofta"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Veg Pulao"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Mix-Veg Raita"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Pickled Salad"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Bread Pakoda"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Aam Panna",
+            "seasonalNote": "Served April–September; coffee is served October–March."
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Tomato Rasam"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "south"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Tomato Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Arhar Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Mix Veg"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti and Ajwain Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Fryums"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Balushahi"
+          }
+        ]
+      },
+      "saturday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Soya Paneer Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Pickle"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Indori Poha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Medu Vada with Sambhar"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Peanut Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": null
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "White Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Senaga Pappu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Paruppu Urundai Kulambu"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Khuska"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Matar Paneer / Matar Mushroom"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "north"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Dahi Bhalla"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Green Salad and Imly Chutney"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Samosa"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Coffee"
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Vengaya Sambhar (Onion)"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Artikai Vepudu"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Soya & Matar Dum Biryani"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Rajma"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Aloo Shimla"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Green Salad"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Kheer"
+          }
+        ]
+      }
+    },
+    "week2": {
+      "sunday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Stuffed Mix Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Pickle"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Mangalore Bajji"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Coriander Coconut Chutney"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Hot Pongal"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Vegetable Sambhar"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": null
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "Brown Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Garlic Pepper Rasam"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Gutti Vankaya"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Tomato Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Pindi Chhole"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Khatta Meetha Petha"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Jeera Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Plain Curd"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti and Bhatura"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Pickled Onion"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Veg Coleslaw Sandwich"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Green Chutney"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Tang",
+            "seasonalNote": "Served April–September; coffee is served October–March."
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Thakkali Sambhar"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "south"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Hari Moong Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Nutri Chilly"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Veg Pulao"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Fryums"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Suji Halwa"
+          }
+        ]
+      },
+      "monday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Stuffed Aloo / Mooli Methi Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Packed Curd"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Vermicelli Upma"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Minapa Punugulu"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "South Tomato Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": "Moong Sprouts"
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "White Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": null
+          },
+          {
+            "slot": "Fruits",
+            "item": "Banana"
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Chamagadda Pulusu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Vegetable Sagu"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Curd Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Dal Makhni"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "north"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Cucumber / Ghiya Raita"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Green Salad"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Veg Bajji"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Green Chutney"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Coffee"
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Tomato Pappu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Aloo Gadda Vepudu"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Chitranna Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Yellow Moong Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "north"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Green Salad"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Coconut Laddu"
+          }
+        ]
+      },
+      "tuesday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Plain Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Hing Jeera Aloo (Dry)"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Sweet Dalia"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": null
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Masala Vegetable Idli"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Coconut Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": null
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "Brown Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": null
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Drum Stick Sambhar"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Potato 65"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Coconut Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Lobia Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Mix Veg"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Mix-Veg Raita"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Green Salad"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Bhel Poori"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Imly Chutney"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Lemon Water",
+            "seasonalNote": "Served April–September; coffee is served October–March."
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Beerakaya Pappu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Vegetable Kurma"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Hyderabadi Biryani"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Maah Chana Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Paneer Butter Masala"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti and Spinach Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Fryums"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Gulab Jamun"
+          }
+        ]
+      },
+      "wednesday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Poori"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Aloo Chana Curry"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Cold Sandwich"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Pickled Onion"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Vegetable Rawa Upma"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": "Soyaseed Sprouts"
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "White Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": null
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Tamarind Rasam"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Mushroom Chettinad Curry"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Pudina Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Sabut Masoor Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "north"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Boondi Raita"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Fryums"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Pav"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Bhaji"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Coffee"
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Pasi Paruppu Sambar"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Donda Kaya Fry"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Puliyodharai"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Rajma Rasila"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Aloo Matar Dry"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Veg Pulao"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Green Salad"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Besan Barfi"
+          }
+        ]
+      },
+      "thursday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Missa Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Pickle"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Vegetable Macroni"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Idli with Sambhar"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Coconut Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": null
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "Brown Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": "Mixed Cut Fruits"
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Pappu Charu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "south"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Soya Biryani"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Punjabi Kadhi Pakoda"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Dum Aloo"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Majjiga Pulusu"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Green Salad"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Kachouri"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Aloo Sabji"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Rooh Afza",
+            "seasonalNote": "Served April–September; coffee is served October–March."
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Senaga Pappu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Avial"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "White Chana"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Manchurian"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Fried Rice / Noodles"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Green Salad"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Boondi Laddu"
+          }
+        ]
+      },
+      "friday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Plain Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Soya Paneer Bhurji"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Aloo Bonda"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Coconut Chutney"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Vermicelli Upma"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": null
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "White Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": null
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Mysore Sambhar"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Veg 65 / Cabbage 65"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Dal Palak"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Soya Chaap Masala"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Jeera Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Plain Curd"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Fryums"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Dabeli"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Imly Chutney"
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Coffee"
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Meal Maker Curry"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Kerala Urulai Roast"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Dal Makhni"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "north"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Vegetable Khichdi"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti and Ajwain Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Green Salad"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Gajar Ka Halwa / Ice Cream"
+          }
+        ]
+      },
+      "saturday": {
+        "breakfast": [
+          {
+            "slot": "Breakfast-Item 1 (North)",
+            "item": "Stuffed Gobhi / Onion Prantha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Packed Curd"
+          },
+          {
+            "slot": "Breakfast-Item 2 (North or South)",
+            "item": "Indori Poha"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Tomato Ketchup"
+          },
+          {
+            "slot": "Breakfast-Item 3 (South)",
+            "item": "Medu Vada with Sambhar"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": "Peanut Chutney"
+          },
+          {
+            "slot": "Healthy Option-Item 4",
+            "item": "Mix Dal Sprouts"
+          },
+          {
+            "slot": "Bread-Item 5",
+            "item": "Brown Bread"
+          },
+          {
+            "slot": "Jam",
+            "item": "Jam"
+          },
+          {
+            "slot": "Butter",
+            "item": "One Sachet"
+          },
+          {
+            "slot": "Hot Beverage 1",
+            "item": "Masala Tea"
+          },
+          {
+            "slot": "Hot Beverage 2",
+            "item": "Coffee"
+          },
+          {
+            "slot": "Hot Beverage 3",
+            "item": "Plain Milk"
+          },
+          {
+            "slot": "Fruits",
+            "item": null
+          }
+        ],
+        "lunch": [
+          {
+            "slot": "Lentils 1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Cabbage Pappu"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Aloo Gadda Vepudu"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Andhara Veg Biryani"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Rajma"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Kadai Paneer"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Curd / Raita",
+            "section": "North Indian",
+            "item": "Dahi Bhalla"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread & Salad",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread & Salad",
+            "item": "Green Salad and Imly Chutney"
+          }
+        ],
+        "snacks": [
+          {
+            "slot": "Snack",
+            "item": "Hakka Noodles"
+          },
+          {
+            "slot": "Accompaniment",
+            "item": null
+          },
+          {
+            "slot": "Beverage 1",
+            "item": "Tea"
+          },
+          {
+            "slot": "Beverage 2",
+            "item": "Tang",
+            "seasonalNote": "Served April–September; coffee is served October–March."
+          }
+        ],
+        "dinner": [
+          {
+            "slot": "Lentils1 (Sambhar / Rasam)",
+            "section": "South Indian",
+            "item": "Pepper Rasam"
+          },
+          {
+            "slot": "Main Veg 1",
+            "section": "South Indian",
+            "item": "Seasonal Vegetable*",
+            "seasonal": true,
+            "cuisine": "south"
+          },
+          {
+            "slot": "Staple Carbs 1",
+            "section": "South Indian",
+            "item": "Bisi Belle Bath"
+          },
+          {
+            "slot": "Lentils 2",
+            "section": "North Indian",
+            "item": "Panchratani Dal"
+          },
+          {
+            "slot": "Main Veg 2",
+            "section": "North Indian",
+            "item": "Mix Veg"
+          },
+          {
+            "slot": "Staple Carbs 2",
+            "section": "North Indian",
+            "item": "Plain Rice"
+          },
+          {
+            "slot": "Indian Breads",
+            "section": "Bread, Salad & Dessert",
+            "item": "Roti"
+          },
+          {
+            "slot": "Accompaniment",
+            "section": "Bread, Salad & Dessert",
+            "item": "Fryums"
+          },
+          {
+            "slot": "Dessert",
+            "section": "Bread, Salad & Dessert",
+            "item": "Fruit Custard"
+          }
+        ]
+      }
+    }
+  },
+  "seasonPeriods": {
+    "augOct": [
+      8,
+      9,
+      10
+    ],
+    "novFeb": [
+      11,
+      12,
+      1,
+      2
+    ],
+    "marMay": [
+      3,
+      4,
+      5
+    ]
+  },
+  "seasonalVegetables": {
+    "north": {
+      "lunch": {
+        "week1-monday": {
+          "augOct": "Bhindi Masala",
+          "novFeb": "Jimikand Matar",
+          "marMay": "Aloo Beans"
+        },
+        "week1-wednesday": {
+          "augOct": "Louki / Tori Lababdar",
+          "novFeb": "Shalgam Matar",
+          "marMay": "Ghia Kofta Curry"
+        },
+        "week1-saturday": {
+          "augOct": "Arbi Ajwaini Masala",
+          "novFeb": "Bengan Bhartha/ Gobhi Gajar Matar",
+          "marMay": "Aloo Gobhi Adraki"
+        },
+        "week2-monday": {
+          "augOct": "Bhindi Do Pyaza",
+          "novFeb": "Aloo Gobhi Matar",
+          "marMay": "Aloo Hara Pyaz"
+        },
+        "week2-wednesday": {
+          "augOct": "Nutri Keema Matar",
+          "novFeb": "Aloo Methi",
+          "marMay": "Aloo Shimla Mirch"
+        }
+      },
+      "dinner": {
+        "week2-monday": {
+          "augOct": "Aloo Parwal / Shimla Mirch",
+          "novFeb": "Sarso Saag + Makairoti / Poori",
+          "marMay": "Karela Aloo Fry"
+        },
+        "week2-friday": {
+          "augOct": "Bhindi Masala",
+          "novFeb": "Palak Corn / Chana",
+          "marMay": "Ghia Kofta Curry"
+        }
+      }
+    },
+    "south": {
+      "lunch": {
+        "week1-thursday": {
+          "augOct": "Mix Veg Poriyal",
+          "novFeb": "Beans Poriyal",
+          "marMay": "Drumstick Tomato"
+        },
+        "week2-thursday": {
+          "augOct": "Beans Tomato Aaloo Curry",
+          "novFeb": "Palak Corn + Makairoti / Poori",
+          "marMay": "Drumstick Baigan Matar"
+        }
+      },
+      "dinner": {
+        "week1-sunday": {
+          "augOct": "Zimikand Pulusu",
+          "novFeb": "Cauliflower Poriyal",
+          "marMay": "Kundru Masala"
+        },
+        "week1-friday": {
+          "augOct": "Bhindi Pulusu",
+          "novFeb": "Chikkudukaya Curry",
+          "marMay": "Zimikand Pulusu"
+        },
+        "week2-sunday": {
+          "augOct": "Beans Poriyal",
+          "novFeb": "Cabbage Dum Fry with Chana Dal",
+          "marMay": "Kundru 65"
+        },
+        "week2-saturday": {
+          "augOct": "Arbi Pulusu",
+          "novFeb": "Turnip Peas Curry",
+          "marMay": "Beans Dum Fry"
+        }
+      }
+    }
+  },
+  "snackDrinkRule": {
+    "drinks": [
+      "Lemon Water",
+      "Rooh Afza",
+      "Aam Panna",
+      "Tang"
+    ],
+    "drinkMonths": [
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+    ],
+    "coffeeMonths": [
+      10,
+      11,
+      12,
+      1,
+      2,
+      3
+    ],
+    "replacement": "Coffee"
+  },
+  "notes": [
+    "This Menu is approved through Mess Student Representative Committee.",
+    "The mess menu is flexible and subject to change periodically based on feedback from the Mess Student Representative Committee.",
+    "In case of non availability of a particular item, alternate item will be cooked after informing DVCM and Warden.",
+    "Drinks will be served with snacks from April to September; from October to March, coffee will be served instead."
+  ],
+  "messServices2026_27": {
+    "title": "Mess Services 2026 - 2027",
+    "tagline": "Dining Beyond the Plate",
+    "services": [
+      {
+        "id": "softFood",
+        "name": "Soft Food Facility",
+        "description": "Light, easy-to-digest meals for recovery and comfort.",
+        "optIn": true
+      },
+      {
+        "id": "packedBreakfast",
+        "name": "Packed Breakfast Option",
+        "description": "Quick grab-and-go breakfasts for early classes and busy schedules.",
+        "optIn": true
+      },
+      {
+        "id": "lunchBox",
+        "name": "Lunch Box Delivery",
+        "description": "Get your lunch delivered near academic blocks during packed schedules.",
+        "optIn": true
+      },
+      {
+        "id": "fastingSatvik",
+        "name": "Fasting & Satvik Meals",
+        "description": "Specially prepared meals provided during fasting periods."
+      },
+      {
+        "id": "warmWater",
+        "name": "Warm Water Facility",
+        "description": "Warm drinking water is available at the mess during winters, for student comfort and health.",
+        "badge": "Winters only"
+      }
+    ],
+    "optInPath": {
+      "title": "How to Opt the First Three Options",
+      "appliesTo": [
+        "Soft Food Facility",
+        "Packed Breakfast Option",
+        "Lunch Box Delivery"
+      ],
+      "steps": [
+        "UMS",
+        "Administrative",
+        "Residential Services",
+        "Special Food Services",
+        "Select your preferred option(s) & complete the process."
+      ],
+      "note": "The above path is to opt for the first three options (Soft Food Facility, Packed Breakfast Option, Lunch Box Delivery) only."
+    },
+    "cafeNote": "Extra milk and fresh fruits are available at the Café on a cash basis only.",
+    "footer": "Healthy Food | Happy Students | A Better Tomorrow"
+  }
+}

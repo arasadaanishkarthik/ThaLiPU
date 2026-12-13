@@ -1,0 +1,3978 @@
+{
+  "hostels": [
+    {
+      "id": "h1",
+      "name": "Hostel 1",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h2",
+      "name": "Hostel 2",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h3",
+      "name": "Hostel 3",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h4",
+      "name": "Hostel 4",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h5",
+      "name": "Hostel 5",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h6",
+      "name": "Hostel 6",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h7",
+      "name": "Hostel 7",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h8",
+      "name": "Hostel 8",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h9",
+      "name": "Hostel 9",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Rajma Masala",
+            "Bhindi Fry",
+            "Boondi Raita",
+            "Phulka",
+            "Onion Salad"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Veg Pulao",
+            "Dal Makhani",
+            "Matar Paneer",
+            "Cucumber Raita",
+            "Butter Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Chana Masala",
+            "Baingan Bharta",
+            "Plain Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Peas Pulao",
+            "Yellow Dal",
+            "Kadai Vegetable",
+            "Mint Raita",
+            "Chapati",
+            "Pickle"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Hyderabadi Veg Biryani",
+            "Mirchi Ka Salan",
+            "Onion Raita",
+            "Dal Fry",
+            "Phulka"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Jeera Rice",
+            "Arhar Dal",
+            "Gobhi Matar",
+            "Raita",
+            "Chapati",
+            "Roasted Papad"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        }
+      }
+    },
+    {
+      "id": "h10",
+      "name": "Hostel 10",
+      "menu": {
+        "2026-12-13": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-14": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-15": {
+          "breakfast": [
+            "Besan Chilla",
+            "Green Chutney",
+            "Sprouted Moong Salad",
+            "Coffee"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-16": {
+          "breakfast": [
+            "Uttapam",
+            "Sambar",
+            "Groundnut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        },
+        "2026-12-17": {
+          "breakfast": [
+            "Pav Bhaji",
+            "Toasted Butter Pav",
+            "Chopped Onion",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Bread Pakora",
+            "Mint Chutney",
+            "Coffee"
+          ],
+          "dinner": [
+            "Butter Roti",
+            "Kadai Paneer",
+            "Dal Makhani",
+            "Jeera Rice",
+            "Rasgulla"
+          ]
+        },
+        "2026-12-18": {
+          "breakfast": [
+            "Methi Thepla",
+            "Dahi",
+            "Mixed Pickle",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Aloo Tikki Chaat",
+            "Sweet & Mint Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Mix Veg Korma",
+            "Masoor Dal",
+            "Steamed Rice",
+            "Fruit Custard"
+          ]
+        },
+        "2026-12-19": {
+          "breakfast": [
+            "Idli",
+            "Sambar",
+            "Coconut Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Macaroni Pasta",
+            "Garlic Bread",
+            "Cold Coffee"
+          ],
+          "dinner": [
+            "Chapati",
+            "Aloo Dum",
+            "Toor Dal",
+            "Veg Fried Rice",
+            "Semiya Payasam"
+          ]
+        },
+        "2026-12-20": {
+          "breakfast": [
+            "Aloo Paratha",
+            "Fresh Curd",
+            "Mango Pickle",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Vada Pav",
+            "Fried Green Chilli",
+            "Ginger Tea"
+          ],
+          "dinner": [
+            "Phulka",
+            "Matar Mushroom",
+            "Dal Tadka",
+            "Steamed Rice",
+            "Jalebi"
+          ]
+        },
+        "2026-12-21": {
+          "breakfast": [
+            "Kanda Poha",
+            "Sev & Lemon",
+            "Boiled Black Chana",
+            "Coffee"
+          ],
+          "lunch": [
+            "Lemon Rice",
+            "Toor Dal Fry",
+            "Aloo Matar",
+            "Buttermilk",
+            "Phulka",
+            "Papad"
+          ],
+          "snacks": [
+            "Khaman Dhokla",
+            "Mustard Tempering",
+            "Lemon Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Shahi Paneer",
+            "Black Dal",
+            "Jeera Rice",
+            "Ice Cream Cup"
+          ]
+        },
+        "2026-12-22": {
+          "breakfast": [
+            "Masala Dosa",
+            "Sambar",
+            "Tomato Chutney",
+            "Filter Coffee"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Pindi Chole",
+            "Mix Veg Sabzi",
+            "Boondi Raita",
+            "Bhatura",
+            "Onion Rings"
+          ],
+          "snacks": [
+            "Onion Pakora",
+            "Coriander Chutney",
+            "Adrak Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Soya Chaap Masala",
+            "Moong Dal Tadka",
+            "Steamed Rice",
+            "Gajar Halwa"
+          ]
+        },
+        "2026-12-23": {
+          "breakfast": [
+            "Chole Bhature",
+            "Sliced Onion & Lemon",
+            "Sweet Lassi",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Moong Dal",
+            "Palak Paneer",
+            "Fresh Curd",
+            "Tawa Roti",
+            "Salad"
+          ],
+          "snacks": [
+            "Samosa",
+            "Tamarind Chutney",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Chapati",
+            "Paneer Butter Masala",
+            "Jeera Rice",
+            "Dal Fry",
+            "Gulab Jamun"
+          ]
+        },
+        "2026-12-24": {
+          "breakfast": [
+            "Suji Upma",
+            "Medu Vada",
+            "Coconut Chutney",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Dal Tadka",
+            "Aloo Gobi",
+            "Fresh Curd",
+            "Chapati",
+            "Green Salad"
+          ],
+          "snacks": [
+            "Bhel Puri",
+            "Sev & Coriander",
+            "Masala Chai"
+          ],
+          "dinner": [
+            "Tawa Roti",
+            "Dal Tadka",
+            "Aloo Methi",
+            "Steamed Rice",
+            "Kheer"
+          ]
+        },
+        "2026-12-25": {
+          "breakfast": [
+            "Paneer Stuffed Paratha",
+            "Butter",
+            "Mint Chutney",
+            "Tea"
+          ],
+          "lunch": [
+            "Steamed Rice",
+            "Kadhi Pakora",
+            "Aloo Jeera",
+            "Tawa Roti",
+            "Papad",
+            "Pickle"
+          ],
+          "snacks": [
+            "Veg Cutlet",
+            "Tomato Ketchup",
+            "Filter Coffee"
+          ],
+          "dinner": [
+            "Phulka",
+            "Malai Kofta",
+            "Peas Pulao",
+            "Yellow Dal",
+            "Moong Dal Halwa"
+          ]
+        },
+        "2026-12-26": {
+          "breakfast": [
+            "Puri Bhaji",
+            "Aloo Rasdar",
+            "Suji Halwa",
+            "Masala Chai"
+          ],
+          "lunch": [
+            "Sambar Rice",
+            "Curd Rice",
+            "Cabbage Poriyal",
+            "Rasam",
+            "Appalam",
+            "Chapati"
+          ],
+          "snacks": [
+            "Pani Puri",
+            "Ragda & Sweet Chutney",
+            "Lemon Iced Tea"
+          ],
+          "dinner": [
+            "Chapati",
+            "Chana Dal",
+            "Bhindi Masala",
+            "Steamed Rice",
+            "Boondi Raita"
+          ]
+        }
+      }
+    }
+  ],
+  "mealTimings": {
+    "breakfast": "7:30–9:30 AM",
+    "lunch": "12:30–2:00 PM",
+    "snacks": "5:00–6:00 PM",
+    "dinner": "7:30–9:30 PM"
+  }
+}
