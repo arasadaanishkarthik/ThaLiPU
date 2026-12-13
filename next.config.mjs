@@ -1,5 +1,5 @@
 /** @type {import('next').NextConfig} */
-const basePath = "/ThaLiPU";
+const basePath = process.env.VERCEL ? "" : "/ThaLiPU";
 
 const nextConfig = {
   output: "export",
