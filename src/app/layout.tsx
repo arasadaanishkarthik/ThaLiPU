@@ -21,6 +21,11 @@ const fontFaceCss = `
 }
 `;
 
+// Vercel Web Analytics: only on Vercel deployments (GitHub Pages has no /_vercel route).
+const isVercel = Boolean(process.env.VERCEL);
+const vercelAnalyticsQueue =
+  "window.va = window.va || function () { (window.vaq = window.vaq || []).push(arguments); };";
+
 export const metadata: Metadata = {
   title: {
     default: "ThaLiPU — LPU Hostel Mess Menu",
@@ -47,6 +52,12 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
         <link rel="preload" href={withBasePath("/fonts/optitimes/OPTITimes-Roman.woff2")} as="font" type="font/woff2" crossOrigin="anonymous" />
         <link rel="preload" href={withBasePath("/fonts/sloop/Sloop-ScriptThree.woff2")} as="font" type="font/woff2" crossOrigin="anonymous" />
         <style dangerouslySetInnerHTML={{ __html: fontFaceCss }} />
+        {isVercel && (
+          <>
+            <script dangerouslySetInnerHTML={{ __html: vercelAnalyticsQueue }} />
+            <script defer src="/_vercel/insights/script.js" />
+          </>
+        )}
       </head>
       <body className="min-h-dvh bg-paper font-sans text-ink antialiased">{children}</body>
     </html>
