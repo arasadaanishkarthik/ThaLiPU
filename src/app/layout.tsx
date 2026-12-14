@@ -5,14 +5,16 @@ import "./globals.css";
 const fontFaceCss = `
 @font-face {
   font-family: "Optitimes";
-  src: url("${withBasePath("/fonts/optitimes/OPTITimes-Roman.otf")}") format("opentype");
+  src: url("${withBasePath("/fonts/optitimes/OPTITimes-Roman.woff2")}") format("woff2"),
+    url("${withBasePath("/fonts/optitimes/OPTITimes-Roman.otf")}") format("opentype");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Sloop";
-  src: url("${withBasePath("/fonts/sloop/Sloop-ScriptThree.ttf")}") format("truetype");
+  src: url("${withBasePath("/fonts/sloop/Sloop-ScriptThree.woff2")}") format("woff2"),
+    url("${withBasePath("/fonts/sloop/Sloop-ScriptThree.ttf")}") format("truetype");
   font-weight: 100 900;
   font-style: normal;
   font-display: swap;
@@ -42,6 +44,8 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
   return (
     <html lang="en">
       <head>
+        <link rel="preload" href={withBasePath("/fonts/optitimes/OPTITimes-Roman.woff2")} as="font" type="font/woff2" crossOrigin="anonymous" />
+        <link rel="preload" href={withBasePath("/fonts/sloop/Sloop-ScriptThree.woff2")} as="font" type="font/woff2" crossOrigin="anonymous" />
         <style dangerouslySetInnerHTML={{ __html: fontFaceCss }} />
       </head>
       <body className="min-h-dvh bg-paper font-sans text-ink antialiased">{children}</body>

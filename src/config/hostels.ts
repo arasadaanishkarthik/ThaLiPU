@@ -9,4 +9,9 @@ export const SITE = {
   title: "ThaLiPU",
   tagline: "Your LPU hostel menu, every meal.",
   institution: "LPU Hostels",
+  author: {
+    name: "Anish Karthik",
+    initials: "AK",
+    linkedin: "https://www.linkedin.com/in/arasadaanishkarthik/",
+  },
 };

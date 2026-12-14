@@ -55,16 +55,18 @@ export type ZonedClock = {
 
 /** Full date + second-level clock reading in the given timezone (Asia/Kolkata by default). */
 export function zonedClock(now: Date = new Date(), timeZone: string = TIMEZONE): ZonedClock {
-  const parts = new Intl.DateTimeFormat("en-CA", {
-    timeZone,
-    year: "numeric",
-    month: "2-digit",
-    day: "2-digit",
-    hour: "2-digit",
-    minute: "2-digit",
-    second: "2-digit",
-    hourCycle: "h23",
-  }).formatToParts(now);
+  const parts = formatter(`clock:${timeZone}`, () =>
+    new Intl.DateTimeFormat("en-CA", {
+      timeZone,
+      year: "numeric",
+      month: "2-digit",
+      day: "2-digit",
+      hour: "2-digit",
+      minute: "2-digit",
+      second: "2-digit",
+      hourCycle: "h23",
+    })
+  ).formatToParts(now);
   const get = (t: string) => parts.find((p) => p.type === t)?.value ?? "00";
   const hours24 = Number(get("hour")) % 24;
   const minutes = Number(get("minute"));
@@ -88,7 +90,19 @@ export function todayKey(now: Date = new Date()): string {
   return zonedNow(now).key;
 }
 
-const f = (key: string, opts: Intl.DateTimeFormatOptions) => fromKey(key).toLocaleDateString("en-IN", { ...opts, timeZone: "UTC" });
+/**
+ * Building an Intl.DateTimeFormat is slow (toLocaleDateString builds one per call),
+ * and the date strip formats dozens of days per render, so formatters are reused.
+ */
+const formatters = new Map<string, Intl.DateTimeFormat>();
+function formatter(id: string, make: () => Intl.DateTimeFormat): Intl.DateTimeFormat {
+  let fmtr = formatters.get(id);
+  if (!fmtr) formatters.set(id, (fmtr = make()));
+  return fmtr;
+}
+
+const f = (key: string, opts: Intl.DateTimeFormatOptions) =>
+  formatter(JSON.stringify(opts), () => new Intl.DateTimeFormat("en-IN", { ...opts, timeZone: "UTC" })).format(fromKey(key));
 export const fmt = {
   weekdayShort: (k: string) => f(k, { weekday: "short" }),
   weekdayLong: (k: string) => f(k, { weekday: "long" }),

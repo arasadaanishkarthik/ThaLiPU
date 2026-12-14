@@ -5,7 +5,7 @@
  */
 
 /** The Sunday that starts Week 1 of the 2-week rotating cycle ("YYYY-MM-DD"). */
-export const WEEK1_ANCHOR_SUNDAY = "2026-12-13";
+export const WEEK1_ANCHOR_SUNDAY = "2026-12-06";
 
 /** Dates ("YYYY-MM-DD") that use Sunday / holiday timings. */
 export const HOLIDAYS = [];

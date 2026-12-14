@@ -18,7 +18,6 @@ type Props = {
   badges: Partial<Record<MealKey, Badge>>;
 };
 
-const SPRING = { type: "spring", stiffness: 300, damping: 34 } as const;
 
 const MEAL_ICONS: Record<MealKey, typeof Sunrise> = {
   breakfast: Sunrise,
@@ -45,9 +44,21 @@ export default function MealTabs({ selected, onSelect, timings, shortTimings, ba
   const refs = useRef<Record<string, HTMLButtonElement | null>>({});
   const idx = MEALS.findIndex((m) => m.key === selected);
 
+  const first = useRef(true);
   useEffect(() => {
-    const el = refs.current[selected];
-    el?.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "center" });
+    // Next frame, and only the tab strip scrolls: scrollIntoView forced a
+    // synchronous layout of the whole page while it was opening.
+    const raf = requestAnimationFrame(() => {
+      const el = refs.current[selected];
+      const box = el?.parentElement;
+      if (!el || !box || box.scrollWidth <= box.clientWidth) return;
+      box.scrollTo({
+        left: el.offsetLeft - (box.clientWidth - el.offsetWidth) / 2,
+        behavior: first.current ? "auto" : "smooth",
+      });
+      first.current = false;
+    });
+    return () => cancelAnimationFrame(raf);
   }, [selected]);
 
   const go = (i: number) => {
@@ -78,8 +89,17 @@ export default function MealTabs({ selected, onSelect, timings, shortTimings, ba
       onKeyDown={onKey}
       onPanEnd={onPanEnd}
       style={{ touchAction: "pan-y" }}
-      className="no-scrollbar flex snap-x snap-mandatory gap-1.5 overflow-x-auto rounded-[8px] border border-divider bg-paper-card p-1.5 sm:grid sm:grid-cols-4 sm:gap-0 sm:overflow-visible sm:rounded-none sm:border-x-0 sm:bg-transparent sm:p-0"
+      className="no-scrollbar relative flex snap-x snap-mandatory gap-1.5 overflow-x-auto rounded-[8px] border border-divider bg-paper-card p-1.5 sm:grid sm:grid-cols-4 sm:gap-0 sm:overflow-visible sm:rounded-none sm:border-x-0 sm:bg-transparent sm:p-0"
     >
+      {/* Desktop selection: one indicator slid with a transform (no layout measuring). */}
+      <span
+        aria-hidden
+        className="pointer-events-none absolute inset-y-0 left-0 hidden transition-transform duration-500 ease-calm sm:block"
+        style={{ width: `${100 / MEALS.length}%`, transform: `translateX(${Math.max(idx, 0) * 100}%)` }}
+      >
+        <span className="absolute inset-0 bg-paper-card" />
+        <span className="absolute inset-x-0 bottom-[-1px] h-[2px] bg-terracotta" />
+      </span>
       {MEALS.map((m) => {
         const active = m.key === selected;
         const badge = badges[m.key];
@@ -102,27 +122,12 @@ export default function MealTabs({ selected, onSelect, timings, shortTimings, ba
             onClick={() => onSelect(m.key)}
             className="group relative flex min-h-[54px] min-w-[7.4rem] flex-1 shrink-0 snap-start flex-col items-start justify-center rounded-[6px] px-3 py-2 text-left sm:min-w-0 sm:rounded-none sm:px-5 sm:py-5 [&:not(:first-child)]:sm:border-l [&:not(:first-child)]:sm:border-divider"
           >
-            {active && (
-              <motion.span
-                layoutId="meal-pill"
-                transition={SPRING}
-                className="absolute inset-0 rounded-[6px] bg-ink sm:hidden"
-              />
-            )}
-            {active && (
-              <>
-                <motion.span
-                  layoutId="meal-wash"
-                  transition={SPRING}
-                  className="absolute inset-0 hidden bg-paper-card sm:block"
-                />
-                <motion.span
-                  layoutId="meal-rule"
-                  transition={SPRING}
-                  className="absolute inset-x-0 bottom-[-1px] hidden h-[2px] bg-terracotta sm:block"
-                />
-              </>
-            )}
+            <span
+              aria-hidden
+              className={`absolute inset-0 rounded-[6px] bg-ink transition-opacity duration-300 sm:hidden ${
+                active ? "opacity-100" : "opacity-0"
+              }`}
+            />
 
             <span className="relative hidden min-h-[1.35rem] w-full items-center justify-between gap-2 sm:flex">
               <span className="label inline-flex items-center gap-1.5">

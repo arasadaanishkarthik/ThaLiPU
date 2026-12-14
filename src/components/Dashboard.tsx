@@ -35,7 +35,8 @@ export default function Dashboard({
   playIntro,
   onIntroDone,
 }: Props) {
-  const now = useNow(1000);
+  // The dashboard is hidden behind an open hostel, so stop its clock until it is back.
+  const now = useNow(1000, activeHostelId === null);
   const clock = useMemo(() => (now ? zonedClock(now) : null), [now]);
   const zoned = useMemo(() => (clock ? { key: clock.key, minutes: clock.totalMinutes } : null), [clock]);
 
@@ -82,7 +83,7 @@ export default function Dashboard({
 
   return (
     <main className="page-shell min-h-dvh pb-[max(3.5rem,env(safe-area-inset-bottom))]">
-      <Navbar clock={clock} playIntro={playIntro} />
+      <Navbar playIntro={playIntro} />
 
       <HeroSection
         clock={clock}
@@ -107,7 +108,6 @@ export default function Dashboard({
         hostels={HOSTELS}
         hintFor={hintFor}
         defaultHostel={defaultHostel}
-        activeHostelId={activeHostelId}
         playIntro={playIntro}
         onOpen={onOpen}
       />

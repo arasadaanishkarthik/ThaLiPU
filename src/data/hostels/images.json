@@ -1,0 +1,596 @@
+{
+  "bh1": {
+    "width": 1537,
+    "height": 1023,
+    "avif": [
+      [
+        320,
+        "/hostels/bh1-adfb995e-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh1-adfb995e-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh1-adfb995e-960.avif"
+      ],
+      [
+        1280,
+        "/hostels/bh1-adfb995e-1280.avif"
+      ],
+      [
+        1537,
+        "/hostels/bh1-adfb995e-1537.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh1-adfb995e-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh1-adfb995e-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh1-adfb995e-960.webp"
+      ],
+      [
+        1280,
+        "/hostels/bh1-adfb995e-1280.webp"
+      ],
+      [
+        1537,
+        "/hostels/bh1-adfb995e-1537.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh1-adfb995e-640.jpg"
+      ],
+      [
+        1280,
+        "/hostels/bh1-adfb995e-1280.jpg"
+      ]
+    ],
+    "color": "rgb(8, 8, 8)",
+    "blur": "data:image/webp;base64,UklGRkgAAABXRUJQVlA4IDwAAAAQAwCdASoYABAAPu1kqk4ppaQiMAgBMB2JQBOgBY6wl3AA/tFfKnVakksneifM7Hvdh4XccautCgfgAAA=",
+    "kind": "photo"
+  },
+  "bh2": {
+    "width": 1122,
+    "height": 1402,
+    "avif": [
+      [
+        320,
+        "/hostels/bh2-f47ee058-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh2-f47ee058-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh2-f47ee058-960.avif"
+      ],
+      [
+        1122,
+        "/hostels/bh2-f47ee058-1122.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh2-f47ee058-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh2-f47ee058-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh2-f47ee058-960.webp"
+      ],
+      [
+        1122,
+        "/hostels/bh2-f47ee058-1122.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh2-f47ee058-640.jpg"
+      ],
+      [
+        1122,
+        "/hostels/bh2-f47ee058-1122.jpg"
+      ]
+    ],
+    "color": "rgb(8, 8, 8)",
+    "blur": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAABQBQCdASoYAB4APu1urlIppiQiqAgBMB2JQBYj8BAmUZ10SCc03Lqu0pUxUYnqWzbTKAAA/sv+UYV3IOOnm8KGD4MNEnVLPNy25mjpb6KKVf3LTzGxrNE5TOTz5s1YVziK1BHNBf+ktEHohN2dCJyfT6rcAAAA",
+    "kind": "photo"
+  },
+  "bh3": {
+    "width": 1600,
+    "height": 1200,
+    "avif": [
+      [
+        320,
+        "/hostels/bh3-7061f620-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh3-7061f620-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh3-7061f620-960.avif"
+      ],
+      [
+        1280,
+        "/hostels/bh3-7061f620-1280.avif"
+      ],
+      [
+        1600,
+        "/hostels/bh3-7061f620-1600.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh3-7061f620-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh3-7061f620-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh3-7061f620-960.webp"
+      ],
+      [
+        1280,
+        "/hostels/bh3-7061f620-1280.webp"
+      ],
+      [
+        1600,
+        "/hostels/bh3-7061f620-1600.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh3-7061f620-640.jpg"
+      ],
+      [
+        1280,
+        "/hostels/bh3-7061f620-1280.jpg"
+      ]
+    ],
+    "color": "rgb(152, 88, 72)",
+    "blur": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAABwBACdASoYABIAPu1krU+puaQiMBgIAzAdiUATplBmjYFSVTjm78fXRdgbAAD9DSk+kh40tu3GIwNg16qifhPD0xCkUF3Zd7pmNzfAEXdvmHT6TAW/O8DJAYHsy1vVVAAAAA==",
+    "kind": "illustration"
+  },
+  "bh4": {
+    "width": 1658,
+    "height": 949,
+    "avif": [
+      [
+        320,
+        "/hostels/bh4-dbfb8d7d-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh4-dbfb8d7d-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh4-dbfb8d7d-960.avif"
+      ],
+      [
+        1280,
+        "/hostels/bh4-dbfb8d7d-1280.avif"
+      ],
+      [
+        1600,
+        "/hostels/bh4-dbfb8d7d-1600.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh4-dbfb8d7d-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh4-dbfb8d7d-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh4-dbfb8d7d-960.webp"
+      ],
+      [
+        1280,
+        "/hostels/bh4-dbfb8d7d-1280.webp"
+      ],
+      [
+        1600,
+        "/hostels/bh4-dbfb8d7d-1600.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh4-dbfb8d7d-640.jpg"
+      ],
+      [
+        1280,
+        "/hostels/bh4-dbfb8d7d-1280.jpg"
+      ]
+    ],
+    "color": "rgb(88, 168, 248)",
+    "blur": "data:image/webp;base64,UklGRmIAAABXRUJQVlA4IFYAAACQAwCdASoYAA4APu1iqk4ppaQiMAgBMB2JbACdAB6Fv+QBT2zYAPx/+3CVcrYTsDWm/6/9+9fD08gHHYhE0faNnkMlMI8AIFmOpvJenuvYpavGCgAAAA==",
+    "kind": "photo"
+  },
+  "bh5": {
+    "width": 1600,
+    "height": 1200,
+    "avif": [
+      [
+        320,
+        "/hostels/bh5-ea5f675a-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh5-ea5f675a-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh5-ea5f675a-960.avif"
+      ],
+      [
+        1280,
+        "/hostels/bh5-ea5f675a-1280.avif"
+      ],
+      [
+        1600,
+        "/hostels/bh5-ea5f675a-1600.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh5-ea5f675a-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh5-ea5f675a-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh5-ea5f675a-960.webp"
+      ],
+      [
+        1280,
+        "/hostels/bh5-ea5f675a-1280.webp"
+      ],
+      [
+        1600,
+        "/hostels/bh5-ea5f675a-1600.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh5-ea5f675a-640.jpg"
+      ],
+      [
+        1280,
+        "/hostels/bh5-ea5f675a-1280.jpg"
+      ]
+    ],
+    "color": "rgb(152, 200, 88)",
+    "blur": "data:image/webp;base64,UklGRnoAAABXRUJQVlA4IG4AAACwBQCdASoYABIAPu1or1AppaSiqAqpMB2JZgCsMoPKqsaB4LubRfnIUP5iV6CKQ5jNqRopmAAA8aOK/6fcSuM0dZtcyyhwO0w09ikqIf5PyE1iYqub/VrBDi1ah1l84KYXVhUQnLlNq4IhgcgAAA==",
+    "kind": "illustration"
+  },
+  "bh6": {
+    "width": 1083,
+    "height": 1452,
+    "avif": [
+      [
+        320,
+        "/hostels/bh6-56012d2d-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh6-56012d2d-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh6-56012d2d-960.avif"
+      ],
+      [
+        1083,
+        "/hostels/bh6-56012d2d-1083.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh6-56012d2d-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh6-56012d2d-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh6-56012d2d-960.webp"
+      ],
+      [
+        1083,
+        "/hostels/bh6-56012d2d-1083.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh6-56012d2d-640.jpg"
+      ],
+      [
+        1083,
+        "/hostels/bh6-56012d2d-1083.jpg"
+      ]
+    ],
+    "color": "rgb(104, 168, 248)",
+    "blur": "data:image/webp;base64,UklGRqAAAABXRUJQVlA4IJQAAAAwBQCdASoYACAAPtFaoU2oJaMiN+gBABoJbACdMoR1QDLliHT+CpMSq/WOkSiJQLKXAADLP9RX/Tg47AKE0kcoKFB21OEUbDAWyjF6BMGVUsvj1EZo8tLqjysKDgPNH2cq9LV5BKuzoeivhUuP7qyOzxsON1eDx+SITMa4hHB50Lhoerq/wkRRqc1TLoXxbz/GKUAA",
+    "kind": "photo"
+  },
+  "bh7": {
+    "width": 1600,
+    "height": 1200,
+    "avif": [
+      [
+        320,
+        "/hostels/bh7-2a41ac80-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh7-2a41ac80-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh7-2a41ac80-960.avif"
+      ],
+      [
+        1280,
+        "/hostels/bh7-2a41ac80-1280.avif"
+      ],
+      [
+        1600,
+        "/hostels/bh7-2a41ac80-1600.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh7-2a41ac80-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh7-2a41ac80-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh7-2a41ac80-960.webp"
+      ],
+      [
+        1280,
+        "/hostels/bh7-2a41ac80-1280.webp"
+      ],
+      [
+        1600,
+        "/hostels/bh7-2a41ac80-1600.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh7-2a41ac80-640.jpg"
+      ],
+      [
+        1280,
+        "/hostels/bh7-2a41ac80-1280.jpg"
+      ]
+    ],
+    "color": "rgb(24, 24, 56)",
+    "blur": "data:image/webp;base64,UklGRmQAAABXRUJQVlA4IFgAAACwAwCdASoYABIAPu1kqU2ppaQiMAgBMB2JZWkfVLMSH5h608KCIAD+7h/zs7vaWYjvOhPAM8IO515XfWnLeSXyQkPWM8PB+1Vr8NDv/4I6vla4b4/yS/QA",
+    "kind": "illustration"
+  },
+  "bh8": {
+    "width": 1600,
+    "height": 1200,
+    "avif": [
+      [
+        320,
+        "/hostels/bh8-2590368b-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh8-2590368b-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh8-2590368b-960.avif"
+      ],
+      [
+        1280,
+        "/hostels/bh8-2590368b-1280.avif"
+      ],
+      [
+        1600,
+        "/hostels/bh8-2590368b-1600.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh8-2590368b-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh8-2590368b-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh8-2590368b-960.webp"
+      ],
+      [
+        1280,
+        "/hostels/bh8-2590368b-1280.webp"
+      ],
+      [
+        1600,
+        "/hostels/bh8-2590368b-1600.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh8-2590368b-640.jpg"
+      ],
+      [
+        1280,
+        "/hostels/bh8-2590368b-1280.jpg"
+      ]
+    ],
+    "color": "rgb(152, 88, 72)",
+    "blur": "data:image/webp;base64,UklGRmwAAABXRUJQVlA4IGAAAAAQBACdASoYABIAPuVgpU2pJaOiMAwBIByJQBOgA1ywaDYilRFKqBumAAD6ZuC9w0/aIxPG1kq8ufuoIRM6iNEIki1NBmehLhwaeMTow+oebtmkm1BifUGYOCIC6zXl4AA=",
+    "kind": "illustration"
+  },
+  "bh9": {
+    "width": 1600,
+    "height": 1200,
+    "avif": [
+      [
+        320,
+        "/hostels/bh9-7692c81a-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh9-7692c81a-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh9-7692c81a-960.avif"
+      ],
+      [
+        1280,
+        "/hostels/bh9-7692c81a-1280.avif"
+      ],
+      [
+        1600,
+        "/hostels/bh9-7692c81a-1600.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh9-7692c81a-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh9-7692c81a-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh9-7692c81a-960.webp"
+      ],
+      [
+        1280,
+        "/hostels/bh9-7692c81a-1280.webp"
+      ],
+      [
+        1600,
+        "/hostels/bh9-7692c81a-1600.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh9-7692c81a-640.jpg"
+      ],
+      [
+        1280,
+        "/hostels/bh9-7692c81a-1280.jpg"
+      ]
+    ],
+    "color": "rgb(88, 72, 104)",
+    "blur": "data:image/webp;base64,UklGRmAAAABXRUJQVlA4IFQAAACwAwCdASoYABIAPulkpE2pJi+iMAwB8B0JYwC06CHU2HJxdo8ygAD+zUeLsgCos5XR1mNv9AO4RlmMbU8MSGelv85TO/t2rAZI9Ey0D/OQOotIAAA=",
+    "kind": "illustration"
+  },
+  "bh10": {
+    "width": 1600,
+    "height": 1200,
+    "avif": [
+      [
+        320,
+        "/hostels/bh10-049d080c-320.avif"
+      ],
+      [
+        640,
+        "/hostels/bh10-049d080c-640.avif"
+      ],
+      [
+        960,
+        "/hostels/bh10-049d080c-960.avif"
+      ],
+      [
+        1280,
+        "/hostels/bh10-049d080c-1280.avif"
+      ],
+      [
+        1600,
+        "/hostels/bh10-049d080c-1600.avif"
+      ]
+    ],
+    "webp": [
+      [
+        320,
+        "/hostels/bh10-049d080c-320.webp"
+      ],
+      [
+        640,
+        "/hostels/bh10-049d080c-640.webp"
+      ],
+      [
+        960,
+        "/hostels/bh10-049d080c-960.webp"
+      ],
+      [
+        1280,
+        "/hostels/bh10-049d080c-1280.webp"
+      ],
+      [
+        1600,
+        "/hostels/bh10-049d080c-1600.webp"
+      ]
+    ],
+    "jpg": [
+      [
+        640,
+        "/hostels/bh10-049d080c-640.jpg"
+      ],
+      [
+        1280,
+        "/hostels/bh10-049d080c-1280.jpg"
+      ]
+    ],
+    "color": "rgb(168, 200, 216)",
+    "blur": "data:image/webp;base64,UklGRoAAAABXRUJQVlA4IHQAAAAwBQCdASoYABIAPt1Ypk2opSOiN/qoARAbiWIAnTKDKQBOd757vjxQPlRuPPKNYKpLKAD+l8p63dLh08+9Z0hAodKYGC3iqJrPqn2dx0yZo07rXbx49B4oJRtlEMconPiXj0T2rW4tEHRfSAWFijim7zQAAA==",
+    "kind": "illustration"
+  }
+}

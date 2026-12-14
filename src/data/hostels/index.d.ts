@@ -5,6 +5,7 @@ export type HostelEntry = {
   name: string;
   menuId?: string | null;
   officialPdf?: string | null;
+  /** Key into src/data/hostels/images.json (built by `npm run images`). */
   image?: string | null;
 };
 

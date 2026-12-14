@@ -3,7 +3,8 @@
 import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { useEffect, useState } from "react";
-import { withBasePath } from "@/lib/paths";
+import HostelPicture from "./HostelPicture";
+import { hostelImage } from "@/lib/hostelImages";
 
 type Props = {
   id: string;
@@ -16,7 +17,6 @@ type Props = {
   hasMenu: boolean;
   image?: string | null;
   isDefault: boolean;
-  isActive: boolean;
   intro: boolean;
   onOpen: (id: string, el: HTMLElement) => void;
 };
@@ -34,13 +34,12 @@ export default function HostelCard({
   hasMenu,
   image,
   isDefault,
-  isActive,
   intro,
   onOpen,
 }: Props) {
   const num = String(index + 1).padStart(2, "0");
   const [canHover, setCanHover] = useState(false);
-  const imageSrc = image ? withBasePath(image) : null;
+  const imageSrc = hostelImage(image) ? image : null;
 
   useEffect(() => {
     if (typeof window !== "undefined" && window.matchMedia) {
@@ -71,7 +70,6 @@ export default function HostelCard({
     >
       <motion.button
         type="button"
-        layoutId={isActive ? undefined : `hostel-card-${id}`}
         data-hostel-card={id}
         onClick={(e) => onOpen(id, e.currentTarget)}
         aria-label={`${name}. ${hasMenu ? "View today's mess menu" : "Menu not yet published"}`}
@@ -87,21 +85,17 @@ export default function HostelCard({
       >
         {imageSrc && (
           <>
-            <img
-              src={imageSrc}
-              alt=""
-              aria-hidden="true"
-              loading="lazy"
-              className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[center_20%] transition-transform duration-500 ease-calm group-hover:scale-[1.04]"
+            <HostelPicture
+              image={imageSrc}
+              sizes="(min-width: 1280px) 20vw, (min-width: 1024px) 25vw, (min-width: 768px) 33vw, 50vw"
+              position="object-[center_20%]"
+              className="transition-transform duration-500 ease-calm group-hover:scale-[1.04]"
             />
-            <span
-              aria-hidden
-              className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1A1410]/92 via-[#1A1410]/60 to-[#1A1410]/35"
-            />
+            <span aria-hidden className="photo-scrim-soft pointer-events-none absolute inset-0" />
           </>
         )}
 
-        <span className="relative z-10 flex items-center justify-between gap-1.5">
+        <span className={`relative z-10 flex items-center justify-between gap-1.5 ${imageSrc ? "text-on-photo" : ""}`}>
           <span className={`label !text-[0.64rem] sm:!text-[0.7rem] ${imageSrc ? "!text-paper/85" : ""}`}>
             No. {num}
           </span>
@@ -119,19 +113,17 @@ export default function HostelCard({
 
         <motion.span
           aria-hidden
-          layout="position"
-          layoutId={isActive ? undefined : `hostel-num-${id}`}
           variants={numVariants}
           transition={{ duration: 0.45, ease: EASE }}
-          className="relative z-10 mt-2 block font-serif text-[clamp(2.5rem,11vw,4.75rem)] font-normal leading-[0.88] tracking-tight sm:mt-4"
+          className={`relative z-10 mt-2 block font-serif text-[clamp(2.5rem,11vw,4.75rem)] font-normal leading-[0.88] tracking-tight sm:mt-4 ${
+            imageSrc ? "text-on-photo" : ""
+          }`}
         >
           {num}
         </motion.span>
 
-        <span className="relative z-10 mt-auto block pt-3 sm:pt-5">
+        <span className={`relative z-10 mt-auto block pt-3 sm:pt-5 ${imageSrc ? "text-on-photo" : ""}`}>
           <motion.span
-            layout="position"
-            layoutId={isActive ? undefined : `hostel-name-${id}`}
             className={`block truncate font-serif text-[clamp(1rem,4.4vw,1.35rem)] leading-tight ${
               imageSrc ? "text-paper-card" : "text-ink"
             }`}

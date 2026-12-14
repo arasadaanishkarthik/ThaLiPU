@@ -17,6 +17,12 @@ describe("config & shared hostel registry", () => {
     expect(cycleInfo(WEEK1_ANCHOR_SUNDAY, WEEK1_ANCHOR_SUNDAY).day).toBe("sunday");
   });
 
+  it("configured anchor puts Mon 2026-12-14 on Week 2 (breakfast has Minapa Punugulu)", () => {
+    expect(cycleInfo("2026-12-14", WEEK1_ANCHOR_SUNDAY).week).toBe("week2");
+    const breakfast = resolveEntries(data, "2026-12-14", "breakfast", WEEK1_ANCHOR_SUNDAY).map((r) => r.text);
+    expect(breakfast.join(" ")).toContain("Minapa Punugulu");
+  });
+
   it("all 10 hostels share the exact same boys-hostel-menu object and PDF", () => {
     expect(hostels).toHaveLength(10);
     const first = getMenuForHostel(hostels[0]);

@@ -1,7 +1,7 @@
 "use client";
 
-import { AnimatePresence, LayoutGroup, MotionConfig, motion } from "framer-motion";
-import { useCallback, useEffect, useRef, useState } from "react";
+import { AnimatePresence, MotionConfig, motion } from "framer-motion";
+import { startTransition, useCallback, useEffect, useRef, useState } from "react";
 import Dashboard from "./Dashboard";
 import HostelPage from "./HostelPage";
 import ErrorBoundary from "./ErrorBoundary";
@@ -35,6 +35,8 @@ export default function MessApp() {
   const [ready, setReady] = useState(false);
   const [defaultHostel, setDefaultHostelState] = useState<string | null>(null);
   const [introPlayed, setIntroPlayed] = useState(false);
+  /** True once an open hostel fully covers the dashboard, so it can skip painting. */
+  const [covered, setCovered] = useState(false);
   const pushed = useRef(false);
 
   useEffect(() => {
@@ -55,6 +57,7 @@ export default function MessApp() {
   }, []);
 
   useEffect(() => {
+    if (!hostelId) setCovered(false);
     document.documentElement.style.overflow = hostelId ? "hidden" : "";
     return () => {
       document.documentElement.style.overflow = "";
@@ -62,8 +65,12 @@ export default function MessApp() {
   }, [hostelId]);
 
   const open = useCallback((id: string) => {
-    setHostelId(id);
-    setDate(null);
+    // A transition lets React render the hostel page in slices instead of
+    // blocking the tap for the whole render.
+    startTransition(() => {
+      setHostelId(id);
+      setDate(null);
+    });
     window.history.pushState(null, "", `?hostel=${id}`);
     pushed.current = true;
   }, []);
@@ -106,62 +113,70 @@ export default function MessApp() {
 
   return (
     <MotionConfig reducedMotion="user" transition={{ ease: EASE }}>
-      <LayoutGroup>
-        <div inert={hostelId ? true : undefined} aria-hidden={hostelId ? true : undefined}>
-          <Dashboard
-            hostelData={hostelData}
-            defaultHostel={defaultHostel}
-            activeHostelId={hostelId}
-            onOpen={open}
-            onSetDefaultHostel={setDefaultHostel}
-            onClearDefaultHostel={clearDefaultHostel}
-            playIntro={!introPlayed}
-            onIntroDone={() => setIntroPlayed(true)}
-          />
-        </div>
+      <div
+        inert={hostelId ? true : undefined}
+        aria-hidden={hostelId ? true : undefined}
+        className={covered ? "invisible" : undefined}
+      >
+        <Dashboard
+          hostelData={hostelData}
+          defaultHostel={defaultHostel}
+          activeHostelId={hostelId}
+          onOpen={open}
+          onSetDefaultHostel={setDefaultHostel}
+          onClearDefaultHostel={clearDefaultHostel}
+          playIntro={!introPlayed}
+          onIntroDone={() => setIntroPlayed(true)}
+        />
+      </div>
 
-        <AnimatePresence initial={false}>
-          {hostelId && hostelCfg && ready && (
-            <motion.div
-              key={hostelId}
-              layoutId={`hostel-card-${hostelId}`}
-              transition={{ duration: 0.55, ease: EASE }}
-              className="fixed inset-0 z-40 overflow-y-auto overscroll-contain bg-paper"
-              role="dialog"
-              aria-modal="true"
-              aria-label={`${hostelCfg.name} mess menu`}
+      <AnimatePresence initial={false}>
+        {hostelId && hostelCfg && ready && (
+          <motion.div
+            key={hostelId}
+            initial={{ opacity: 0, y: 28 }}
+            animate={{ opacity: 1, y: 0 }}
+            exit={{ opacity: 0, y: 18, transition: { duration: 0.25, ease: EASE } }}
+            transition={{ duration: 0.38, ease: EASE }}
+            onAnimationComplete={(def) => {
+              if (def && typeof def === "object" && "opacity" in def && def.opacity === 1) setCovered(true);
+            }}
+            style={{ willChange: "transform, opacity" }}
+            className="fixed inset-0 z-40 overflow-y-auto overscroll-contain bg-paper"
+            role="dialog"
+            aria-modal="true"
+            aria-label={`${hostelCfg.name} mess menu`}
+          >
+            <ErrorBoundary
+              resetKey={hostelId}
+              fallback={
+                <div className="mx-auto max-w-md px-6 py-24 text-center">
+                  <p className="font-serif text-2xl text-ink">Sorry, this menu couldn&rsquo;t be displayed.</p>
+                  <button
+                    type="button"
+                    onClick={close}
+                    className="label mt-6 !text-ink underline underline-offset-4"
+                  >
+                    &larr; Back to hostels
+                  </button>
+                </div>
+              }
             >
-              <ErrorBoundary
-                resetKey={hostelId}
-                fallback={
-                  <div className="mx-auto max-w-md px-6 py-24 text-center">
-                    <p className="font-serif text-2xl text-ink">Sorry, this menu couldn&rsquo;t be displayed.</p>
-                    <button
-                      type="button"
-                      onClick={close}
-                      className="label mt-6 !text-ink underline underline-offset-4"
-                    >
-                      &larr; Back to hostels
-                    </button>
-                  </div>
-                }
-              >
-                <HostelPage
-                  hostel={hostelCfg}
-                  index={HOSTELS.findIndex((h) => h.id === hostelId)}
-                  state={hostelData(hostelId)}
-                  date={date}
-                  isDefault={defaultHostel === hostelId}
-                  onSetDefault={() => setDefaultHostel(hostelId)}
-                  onClearDefault={clearDefaultHostel}
-                  onDateChange={changeDate}
-                  onBack={close}
-                />
-              </ErrorBoundary>
-            </motion.div>
-          )}
-        </AnimatePresence>
-      </LayoutGroup>
+              <HostelPage
+                hostel={hostelCfg}
+                index={HOSTELS.findIndex((h) => h.id === hostelId)}
+                state={hostelData(hostelId)}
+                date={date}
+                isDefault={defaultHostel === hostelId}
+                onSetDefault={() => setDefaultHostel(hostelId)}
+                onClearDefault={clearDefaultHostel}
+                onDateChange={changeDate}
+                onBack={close}
+              />
+            </ErrorBoundary>
+          </motion.div>
+        )}
+      </AnimatePresence>
     </MotionConfig>
   );
 }

@@ -16,6 +16,8 @@ import { HOLIDAYS, WEEK1_ANCHOR_SUNDAY } from "@/config/menuConfig";
 import { fmt, relativeLabel, zonedNow } from "@/lib/date";
 import { MEALS } from "@/lib/meals";
 import { withBasePath } from "@/lib/paths";
+import { hostelImage } from "@/lib/hostelImages";
+import HostelPicture from "./HostelPicture";
 import {
   buildMealView,
   cycleInfo,
@@ -56,7 +58,8 @@ export default function HostelPage({
   onDateChange,
   onBack,
 }: Props) {
-  const now = useNow(1000);
+  // Only meal status depends on the clock here, so a coarse tick is enough.
+  const now = useNow(15000);
   const zoned = useMemo(() => zonedNow(now ?? new Date()), [now]);
   const today = zoned.key;
   const data = state.status === "ready" ? state.data : null;
@@ -76,6 +79,8 @@ export default function HostelPage({
   const [direction, setDirection] = useState(1);
   const [pdfOpen, setPdfOpen] = useState(false);
   const initialised = useRef(false);
+  /** Below-the-fold sections mount after the open transition so it stays smooth. */
+  const [settled, setSettled] = useState(false);
   const rootRef = useRef<HTMLDivElement>(null);
   const num = String(index + 1).padStart(2, "0");
 
@@ -89,7 +94,13 @@ export default function HostelPage({
   }, [live, date]);
 
   useEffect(() => {
-    rootRef.current?.focus({ preventScroll: true });
+    const t = setTimeout(() => setSettled(true), 450);
+    return () => clearTimeout(t);
+  }, []);
+
+  useEffect(() => {
+    // Focus on the next frame: focusing during mount forced a synchronous layout.
+    const raf = requestAnimationFrame(() => rootRef.current?.focus({ preventScroll: true }));
     const onKey = (e: KeyboardEvent) => {
       if (e.key === "Escape") {
         if (pdfOpen) setPdfOpen(false);
@@ -97,7 +108,10 @@ export default function HostelPage({
       }
     };
     window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
+    return () => {
+      cancelAnimationFrame(raf);
+      window.removeEventListener("keydown", onKey);
+    };
   }, [onBack, pdfOpen]);
 
   const cycle = cycleInfo(effectiveDate, WEEK1_ANCHOR_SUNDAY);
@@ -150,7 +164,7 @@ export default function HostelPage({
   const rel = relativeLabel(effectiveDate, today);
   const services = data?.messServices2026_27;
   const pdfHref = hostel.officialPdf ? withBasePath(hostel.officialPdf) : null;
-  const headerImage = hostel.image ? withBasePath(hostel.image) : null;
+  const headerImage = hostelImage(hostel.image) ? hostel.image : null;
 
   return (
     <div ref={rootRef} tabIndex={-1} className="min-h-dvh outline-none">
@@ -191,45 +205,45 @@ export default function HostelPage({
         <header
           className={
             headerImage
-              ? "relative mb-6 mt-4 flex items-end gap-4 overflow-hidden rounded-[6px] border border-divider bg-ink px-5 py-6 sm:mb-8 sm:mt-6 sm:gap-8 sm:px-8 sm:py-9"
+              ? "relative mb-6 mt-4 flex min-h-[17rem] items-end gap-4 overflow-hidden rounded-[14px] bg-ink px-5 pb-6 pt-16 shadow-[0_18px_40px_-20px_rgba(31,27,22,0.6)] sm:mb-8 sm:mt-6 sm:min-h-[22rem] sm:gap-8 sm:px-9 sm:pb-9 lg:min-h-[24rem]"
               : "flex items-end gap-4 pb-6 pt-5 sm:gap-8 sm:pb-9 sm:pt-10"
           }
         >
           {headerImage && (
             <>
-              <img
-                src={headerImage}
-                alt=""
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[center_22%]"
-              />
+              <motion.span
+                aria-hidden
+                initial={{ scale: 1.08 }}
+                animate={{ scale: 1 }}
+                transition={{ duration: 1.6, ease: EASE }}
+                className="pointer-events-none absolute inset-0"
+              >
+                <HostelPicture image={headerImage} sizes="100vw" priority position="object-[center_35%]" />
+              </motion.span>
+              <span aria-hidden className="photo-scrim pointer-events-none absolute inset-0" />
               <span
                 aria-hidden
-                className="pointer-events-none absolute inset-0 bg-gradient-to-t from-[#1A1410]/92 via-[#1A1410]/68 to-[#1A1410]/40"
+                className="pointer-events-none absolute inset-0 rounded-[14px] ring-1 ring-inset ring-white/10"
               />
             </>
           )}
-          <motion.span
+          <span
             aria-hidden
-            layout="position"
-            layoutId={`hostel-num-${hostel.id}`}
             className={`relative z-10 font-serif text-[clamp(3.25rem,14vw,7.5rem)] font-normal leading-[0.8] tracking-tight ${
               headerImage ? "text-saffron-soft" : "text-terracotta"
             }`}
           >
             {num}
-          </motion.span>
-          <div className="relative z-10 min-w-0 pb-0.5 sm:pb-1">
+          </span>
+          <div className={`relative z-10 min-w-0 pb-0.5 sm:pb-1 ${headerImage ? "text-on-photo" : ""}`}>
             <span className={`label ${headerImage ? "!text-paper/80" : ""}`}>No. {num} &middot; Mess</span>
-            <motion.h1
-              layout="position"
-              layoutId={`hostel-name-${hostel.id}`}
+            <h1
               className={`mt-1 font-serif text-[clamp(1.75rem,7vw,3.5rem)] leading-[1.04] tracking-[-0.01em] ${
                 headerImage ? "text-paper-card" : "text-ink"
               }`}
             >
               {hostel.name}
-            </motion.h1>
+            </h1>
             {data && (
               <>
                 <p
@@ -252,7 +266,7 @@ export default function HostelPage({
                   <span
                     className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 font-mono text-[0.65rem] uppercase tracking-label ${
                       headerImage
-                        ? "border-saffron-soft/60 bg-ink/70 text-saffron-soft"
+                        ? "border-saffron-soft/60 bg-ink/60 text-saffron-soft"
                         : "border-terracotta/40 bg-terracotta/10 text-terracotta"
                     }`}
                   >
@@ -264,7 +278,7 @@ export default function HostelPage({
                     onClick={onClearDefault}
                     className={`inline-flex min-h-[36px] items-center gap-1 rounded-full border px-3 py-1.5 font-mono text-[0.62rem] uppercase tracking-label transition-colors ${
                       headerImage
-                        ? "border-white/30 bg-ink/60 text-paper/85 hover:border-paper-card hover:text-paper-card"
+                        ? "border-white/30 bg-ink/55 text-paper/90 hover:border-paper-card hover:text-paper-card"
                         : "border-divider bg-paper-card text-ink-soft hover:border-ink hover:text-ink"
                     }`}
                   >
@@ -278,7 +292,7 @@ export default function HostelPage({
                   onClick={onSetDefault}
                   className={`inline-flex min-h-[36px] items-center gap-1.5 rounded-full border px-3.5 py-1.5 font-mono text-[0.65rem] uppercase tracking-label transition-colors ${
                     headerImage
-                      ? "border-white/35 bg-ink/65 text-paper-card hover:border-saffron-soft hover:text-saffron-soft"
+                      ? "border-white/35 bg-ink/55 text-paper-card hover:border-saffron-soft hover:bg-ink/60 hover:text-saffron-soft"
                       : "border-divider bg-paper-card text-ink hover:border-terracotta/60 hover:text-terracotta"
                   }`}
                 >
@@ -407,21 +421,23 @@ export default function HostelPage({
               )}
             </section>
 
-            {data.notes && data.notes.length > 0 && (
-              <div className="mt-12">
+            {settled && data.notes && data.notes.length > 0 && (
+              <div className="mt-12 [contain-intrinsic-size:auto_600px] [content-visibility:auto]">
                 <NotesFooter notes={data.notes} />
               </div>
             )}
 
-            {services && (
-              <ErrorBoundary resetKey={hostel.id} fallback={null}>
-                <MessServices services={services} />
-              </ErrorBoundary>
+            {settled && services && (
+              <div className="[contain-intrinsic-size:auto_1200px] [content-visibility:auto]">
+                <ErrorBoundary resetKey={hostel.id} fallback={null}>
+                  <MessServices services={services} />
+                </ErrorBoundary>
+              </div>
             )}
           </>
         )}
 
-        <Footer />
+        {settled && <Footer />}
       </motion.div>
 
       <AnimatePresence>

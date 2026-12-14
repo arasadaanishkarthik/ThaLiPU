@@ -4,7 +4,8 @@ import { AnimatePresence, motion } from "framer-motion";
 import { ArrowRight, Bookmark, BookmarkCheck, ChevronDown, X } from "lucide-react";
 import { useEffect, useState } from "react";
 import type { HostelConfig } from "@/config/hostels";
-import { withBasePath } from "@/lib/paths";
+import HostelPicture from "./HostelPicture";
+import { hostelImage } from "@/lib/hostelImages";
 
 const EASE = [0.22, 1, 0.36, 1] as const;
 
@@ -33,7 +34,7 @@ export default function SavedHostel({
 }: Props) {
   const [pickerOpen, setPickerOpen] = useState(false);
   const num = hostel ? String(index + 1).padStart(2, "0") : "";
-  const imageSrc = hostel?.image ? withBasePath(hostel.image) : null;
+  const imageSrc = hostel && hostelImage(hostel.image) ? hostel.image : null;
 
   useEffect(() => {
     if (!pickerOpen) return;
@@ -52,107 +53,71 @@ export default function SavedHostel({
       aria-label="Your Default Hostel"
       className="mt-5 sm:mt-7"
     >
-      <div className="card-paper relative overflow-hidden rounded-[4px] border border-divider">
-        <span aria-hidden className="absolute inset-y-0 left-0 w-[3px] bg-terracotta" />
+      <div className="card-paper relative overflow-hidden rounded-[10px] border border-divider shadow-[0_10px_28px_-18px_rgba(31,27,22,0.45)]">
+        <span aria-hidden className="absolute inset-y-0 left-0 z-20 w-[3px] bg-terracotta" />
 
         {hostel ? (
           <div className="flex flex-col sm:flex-row sm:items-stretch">
             <button
               type="button"
               onClick={(e) => onOpen(hostel.id, e.currentTarget)}
-              className={`group relative flex min-h-[52px] min-w-0 flex-1 flex-col gap-2 overflow-hidden px-4 py-3 text-left transition-colors duration-300 sm:flex-row sm:items-center sm:gap-6 sm:px-6 sm:py-4 ${
-                imageSrc ? "bg-ink" : "hover:bg-paper-deep/50"
-              }`}
+              className="group relative flex min-h-[52px] min-w-0 flex-1 items-stretch overflow-hidden text-left transition-colors duration-300 hover:bg-paper-deep/40"
             >
               {imageSrc && (
-                <>
-                  <img
-                    src={imageSrc}
-                    alt=""
-                    aria-hidden="true"
-                    loading="lazy"
-                    className="pointer-events-none absolute inset-0 h-full w-full object-cover object-[center_25%] transition-transform duration-500 ease-calm group-hover:scale-[1.02]"
+                <span
+                  aria-hidden
+                  className="relative w-[5.5rem] shrink-0 overflow-hidden sm:absolute sm:inset-y-0 sm:right-0 sm:w-[40%] sm:photo-fade-left"
+                >
+                  <HostelPicture
+                    key={imageSrc}
+                    image={imageSrc}
+                    sizes="(min-width: 640px) 40vw, 88px"
+                    position="object-[center_35%]"
+                    className="transition-transform duration-700 ease-calm group-hover:scale-[1.05]"
                   />
-                  <span
-                    aria-hidden
-                    className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#1A1410]/92 via-[#1A1410]/78 to-[#1A1410]/65"
-                  />
-                </>
+                </span>
               )}
 
-              <div className="relative z-10 flex items-center justify-between gap-2 sm:shrink-0">
-                <span className="flex items-center gap-2">
-                  <BookmarkCheck
-                    className={`h-3.5 w-3.5 shrink-0 ${imageSrc ? "text-saffron-soft" : "text-terracotta"}`}
-                    aria-hidden
-                  />
-                  <span className={`label ${imageSrc ? "!text-saffron-soft" : "!text-terracotta"}`}>
-                    Default Hostel
+              <div className={`relative z-10 flex min-w-0 flex-1 flex-col gap-1.5 px-4 py-3 sm:flex-row sm:items-center sm:gap-6 sm:px-6 sm:py-5 ${imageSrc ? "sm:pr-[34%]" : ""}`}>
+                <div className="flex items-center justify-between gap-2 sm:shrink-0">
+                  <span className="flex items-center gap-2">
+                    <BookmarkCheck className="h-3.5 w-3.5 shrink-0 text-terracotta" aria-hidden />
+                    <span className="label !text-terracotta">Default Hostel</span>
                   </span>
-                </span>
-                <span
-                  className={`inline-flex items-center gap-1 font-mono text-[0.62rem] uppercase tracking-label sm:hidden ${
-                    imageSrc ? "text-paper-card" : "text-ink"
-                  }`}
-                >
-                  View Menu
-                  <ArrowRight className="h-3.5 w-3.5" aria-hidden />
-                </span>
-              </div>
-
-              <span
-                className={`relative z-10 hidden h-7 w-px sm:block ${imageSrc ? "bg-white/25" : "bg-divider"}`}
-                aria-hidden
-              />
-
-              <div className="relative z-10 flex min-w-0 flex-1 items-baseline gap-3 sm:items-center sm:gap-5">
-                <span
-                  className={`shrink-0 font-serif text-2xl font-normal leading-none sm:text-3xl ${
-                    imageSrc ? "text-paper-card" : "text-ink"
-                  }`}
-                >
-                  {num}
-                </span>
-
-                <div className="min-w-0 flex-1">
-                  <span
-                    className={`block truncate font-serif text-lg leading-tight sm:text-xl ${
-                      imageSrc ? "text-paper-card" : "text-ink"
-                    }`}
-                  >
-                    {hostel.name}
-                  </span>
-                  <span
-                    className={`mt-0.5 block truncate text-[0.84rem] sm:text-[0.92rem] ${
-                      imageSrc ? "text-paper/80" : "text-ink-faint"
-                    }`}
-                  >
-                    <span
-                      className={`font-mono text-[0.66rem] uppercase tracking-[0.12em] ${
-                        imageSrc ? "text-paper-card" : "text-ink-soft"
-                      }`}
-                    >
-                      {previewLabel}
-                    </span>
-                    {" · "}
-                    {preview}
+                  <span className="inline-flex items-center gap-1 font-mono text-[0.62rem] uppercase tracking-label text-ink sm:hidden">
+                    View
+                    <ArrowRight className="h-3.5 w-3.5" aria-hidden />
                   </span>
                 </div>
-              </div>
 
-              <span
-                className={`relative z-10 hidden shrink-0 items-center gap-1.5 font-mono text-[0.7rem] uppercase tracking-[0.14em] transition-colors sm:inline-flex ${
-                  imageSrc
-                    ? "text-paper-card group-hover:text-saffron-soft"
-                    : "text-ink group-hover:text-terracotta"
-                }`}
-              >
-                <span>View Menu</span>
-                <ArrowRight
-                  className="h-3.5 w-3.5 transition-transform duration-300 ease-calm group-hover:translate-x-1"
-                  aria-hidden
-                />
-              </span>
+                <span className="hidden h-7 w-px bg-divider sm:block" aria-hidden />
+
+                <div className="flex min-w-0 flex-1 items-baseline gap-3 sm:items-center sm:gap-5">
+                  <span className="shrink-0 font-serif text-2xl font-normal leading-none text-terracotta sm:text-3xl">{num}</span>
+                  <div className="min-w-0 flex-1">
+                    <span className="block truncate font-serif text-lg leading-tight text-ink sm:text-xl">{hostel.name}</span>
+                    <span className="mt-0.5 block truncate text-[0.84rem] text-ink-faint sm:text-[0.92rem]">
+                      <span className="font-mono text-[0.66rem] uppercase tracking-[0.12em] text-ink-soft">{previewLabel}</span>
+                      {" · "}
+                      {preview}
+                    </span>
+                  </div>
+                </div>
+
+                <span
+                  className={`hidden shrink-0 items-center gap-1.5 font-mono text-[0.7rem] uppercase tracking-[0.14em] transition-colors duration-300 sm:inline-flex ${
+                    imageSrc
+                      ? "absolute right-5 top-1/2 -translate-y-1/2 rounded-full border border-white/40 bg-paper-card/95 px-3.5 py-2 text-ink shadow-[0_6px_18px_-8px_rgba(31,27,22,0.5)] group-hover:bg-paper-card group-hover:text-terracotta"
+                      : "text-ink group-hover:text-terracotta"
+                  }`}
+                >
+                  <span>View Menu</span>
+                  <ArrowRight
+                    className="h-3.5 w-3.5 transition-transform duration-300 ease-calm group-hover:translate-x-1"
+                    aria-hidden
+                  />
+                </span>
+              </div>
             </button>
 
             <div className="flex shrink-0 items-center justify-end gap-2 border-t border-divider px-4 py-2 sm:border-l sm:border-t-0 sm:px-4 sm:py-0">

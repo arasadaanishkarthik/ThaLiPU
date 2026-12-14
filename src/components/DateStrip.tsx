@@ -1,6 +1,6 @@
 "use client";
 
-import { motion, useReducedMotion } from "framer-motion";
+import { useReducedMotion } from "framer-motion";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { useEffect, useMemo, useRef } from "react";
 import CalendarPicker from "./CalendarPicker";
@@ -29,15 +29,20 @@ export default function DateStrip({ selected, today, hasData, onChange }: Props)
   }, [selected, today]);
 
   useEffect(() => {
-    const box = scroller.current;
-    const el = box?.querySelector<HTMLElement>(`[data-key="${selected}"]`);
-    if (!box || !el) return;
-    box.scrollTo({
-      left: el.offsetLeft - (box.clientWidth - el.offsetWidth) / 2,
-      behavior: first.current || reduce ? "auto" : "smooth",
+    // Measure on the next frame, after the browser's own layout, rather than
+    // forcing a synchronous layout of the freshly mounted page.
+    const raf = requestAnimationFrame(() => {
+      const box = scroller.current;
+      const el = box?.querySelector<HTMLElement>(`[data-key="${selected}"]`);
+      if (!box || !el) return;
+      box.scrollTo({
+        left: el.offsetLeft - (box.clientWidth - el.offsetWidth) / 2,
+        behavior: first.current || reduce ? "auto" : "smooth",
+      });
+      first.current = false;
+      if (box.contains(document.activeElement)) el.focus({ preventScroll: true });
     });
-    first.current = false;
-    if (box.contains(document.activeElement)) el.focus({ preventScroll: true });
+    return () => cancelAnimationFrame(raf);
   }, [selected, reduce, keys]);
 
   const onKey = (e: React.KeyboardEvent) => {
@@ -56,9 +61,8 @@ export default function DateStrip({ selected, today, hasData, onChange }: Props)
         <ChevronLeft className="h-4 w-4" aria-hidden />
       </button>
 
-      <motion.div
+      <div
         ref={scroller}
-        layoutScroll
         role="group"
         aria-label="Choose a date"
         onKeyDown={onKey}
@@ -82,13 +86,12 @@ export default function DateStrip({ selected, today, hasData, onChange }: Props)
                 !active && isToday ? "ring-1 ring-inset ring-ink/35" : ""
               }`}
             >
-              {active && (
-                <motion.span
-                  layoutId="date-pill"
-                  className="absolute inset-0 rounded-full bg-terracotta"
-                  transition={{ type: "spring", stiffness: 280, damping: 32 }}
-                />
-              )}
+              <span
+                aria-hidden
+                className={`absolute inset-0 rounded-full bg-terracotta transition-[opacity,transform] duration-300 ease-calm ${
+                  active ? "scale-100 opacity-100" : "scale-75 opacity-0"
+                }`}
+              />
               <span
                 className={`relative font-mono text-[0.58rem] uppercase tracking-label transition-colors duration-200 ${
                   active ? "text-paper/85" : isToday ? "font-medium text-terracotta" : "text-ink-faint"
@@ -116,7 +119,7 @@ export default function DateStrip({ selected, today, hasData, onChange }: Props)
             </button>
           );
         })}
-      </motion.div>
+      </div>
 
       <button type="button" className={arrowBtn} onClick={() => onChange(addDays(selected, 1))} aria-label="Next day">
         <ChevronRight className="h-4 w-4" aria-hidden />
